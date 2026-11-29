@@ -3,15 +3,15 @@
   "provider": "zxfps",
   "source": "准星工具站",
   "sourceURL": "https://tool.zxfps.com",
-  "fetchedAt": "2026-11-29T08:31:39.253Z",
+  "fetchedAt": "2026-11-29T09:01:29.715Z",
   "builds": [
     {
       "name": "均衡套装",
-      "cost": 107199,
-      "value": 112823,
+      "cost": 107115,
+      "value": 112753,
       "threshold": 112500,
       "lv": "0",
-      "sourceTime": "2026-11-29T08:30:44.000Z",
+      "sourceTime": "2026-11-29T09:00:44.000Z",
       "items": [
         {
           "name": "AKS-74U突击步枪",
@@ -24,13 +24,18 @@
           "type": "枪械1-枪口"
         },
         {
-          "name": "轻型户外背包",
-          "price": 7013,
+          "name": "轻型防弹衣",
+          "price": 3700,
+          "type": "护甲"
+        },
+        {
+          "name": "斜挎包",
+          "price": 2750,
           "type": "背包"
         },
         {
-          "name": "简易携行弹挂",
-          "price": 3915,
+          "name": "HD3战术胸挂",
+          "price": 4394,
           "type": "胸挂"
         },
         {
@@ -47,7 +52,7 @@
       "value": 112845,
       "threshold": 112500,
       "lv": "0",
-      "sourceTime": "2026-11-29T08:30:44.000Z",
+      "sourceTime": "2026-11-29T09:00:44.000Z",
       "items": [
         {
           "name": "AKS-74U突击步枪",
@@ -83,7 +88,7 @@
       "value": 112881,
       "threshold": 112500,
       "lv": "0",
-      "sourceTime": "2026-11-29T08:30:44.000Z",
+      "sourceTime": "2026-11-29T09:00:44.000Z",
       "items": [
         {
           "name": "AKS-74U突击步枪",
@@ -119,12 +124,12 @@
       "source": "准星工具站"
     },
     {
-      "name": "胸挂优先",
-      "cost": 180047,
-      "value": 187737,
+      "name": "枪械优先",
+      "cost": 177704,
+      "value": 187727,
       "threshold": 187500,
       "lv": "1",
-      "sourceTime": "2026-11-29T08:30:44.000Z",
+      "sourceTime": "2026-11-29T09:00:44.000Z",
       "items": [
         {
           "name": "AKS-74U突击步枪",
@@ -137,24 +142,60 @@
           "type": "枪1-枪托"
         },
         {
-          "name": "折叠握把",
-          "price": 10801,
-          "type": "枪1-前握把"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
+          "name": "DTK制退器",
+          "price": 21757,
           "type": "枪1-枪口"
         },
         {
-          "name": "AK12聚合物30发弹匣",
-          "price": 3559,
-          "type": "枪1-弹匣"
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪1-后握把"
         },
         {
-          "name": "PSO狙击8倍瞄准镜",
-          "price": 11996,
-          "type": "枪1-瞄具"
+          "name": "安保防弹衣",
+          "price": 2390,
+          "type": "护甲"
+        },
+        {
+          "name": "MAP侦察背包",
+          "price": 33058,
+          "type": "背包"
+        },
+        {
+          "name": "简易携行弹挂",
+          "price": 3915,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "均衡套装",
+      "cost": 177741,
+      "value": 187764,
+      "threshold": 187500,
+      "lv": "1",
+      "sourceTime": "2026-11-29T09:00:44.000Z",
+      "items": [
+        {
+          "name": "AKS-74U突击步枪",
+          "price": 12068,
+          "type": "枪1"
+        },
+        {
+          "name": "AK19枪托",
+          "price": 15307,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪1-后握把"
         },
         {
           "name": "安保头盔",
@@ -167,13 +208,69 @@
           "type": "背包"
         },
         {
+          "name": "HD3战术胸挂",
+          "price": 4394,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "胸挂优先",
+      "cost": 182357,
+      "value": 187702,
+      "threshold": 187500,
+      "lv": "1",
+      "sourceTime": "2026-11-29T09:00:44.000Z",
+      "items": [
+        {
+          "name": "UZI冲锋枪",
+          "price": 12066,
+          "type": "枪1"
+        },
+        {
+          "name": "战斗红点瞄准镜",
+          "price": 13329,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "精英轻型枪托",
+          "price": 16291,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "RK-0前握把",
+          "price": 26817,
+          "type": "枪1-前握把"
+        },
+        {
+          "name": "轻语战术消音器",
+          "price": 69613,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "安保头盔",
+          "price": 1948,
+          "type": "头盔"
+        },
+        {
+          "name": "安保防弹衣",
+          "price": 2390,
+          "type": "护甲"
+        },
+        {
+          "name": "DASH战术背包",
+          "price": 15156,
+          "type": "背包"
+        },
+        {
           "name": "G01战术弹挂",
           "price": 10157,
           "type": "胸挂"
         },
         {
-          "name": "M1911",
-          "price": 11540,
+          "name": "沙漠之鹰",
+          "price": 14590,
           "type": "手枪"
         }
       ],
@@ -181,133 +278,11 @@
     },
     {
       "name": "枪械优先",
-      "cost": 181275,
-      "value": 187986,
-      "threshold": 187500,
-      "lv": "1",
-      "sourceTime": "2026-11-29T08:30:44.000Z",
-      "items": [
-        {
-          "name": "AKS-74U突击步枪",
-          "price": 12068,
-          "type": "枪1"
-        },
-        {
-          "name": "AK19枪托",
-          "price": 15307,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "折叠握把",
-          "price": 10801,
-          "type": "枪1-前握把"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "AK12聚合物30发弹匣",
-          "price": 3559,
-          "type": "枪1-弹匣"
-        },
-        {
-          "name": "PSO狙击8倍瞄准镜",
-          "price": 11996,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "DRO 战术头盔",
-          "price": 8352,
-          "type": "头盔"
-        },
-        {
-          "name": "通用战术背心",
-          "price": 14591,
-          "type": "护甲"
-        },
-        {
-          "name": "MAP侦察背包",
-          "price": 33058,
-          "type": "背包"
-        },
-        {
-          "name": "快速侦察胸挂",
-          "price": 1930,
-          "type": "胸挂"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "均衡套装",
-      "cost": 181275,
-      "value": 187994,
-      "threshold": 187500,
-      "lv": "1",
-      "sourceTime": "2026-11-29T08:30:44.000Z",
-      "items": [
-        {
-          "name": "AKS-74U突击步枪",
-          "price": 12068,
-          "type": "枪1"
-        },
-        {
-          "name": "AK19枪托",
-          "price": 15307,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "折叠握把",
-          "price": 10801,
-          "type": "枪1-前握把"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "AK12聚合物30发弹匣",
-          "price": 3559,
-          "type": "枪1-弹匣"
-        },
-        {
-          "name": "PSO狙击8倍瞄准镜",
-          "price": 11996,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "DRO 战术头盔",
-          "price": 8352,
-          "type": "头盔"
-        },
-        {
-          "name": "通用战术背心",
-          "price": 14591,
-          "type": "护甲"
-        },
-        {
-          "name": "MAP侦察背包",
-          "price": 33058,
-          "type": "背包"
-        },
-        {
-          "name": "便携胸包",
-          "price": 1930,
-          "type": "胸挂"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "枪械优先",
-      "cost": 537228,
-      "value": 550275,
+      "cost": 533947,
+      "value": 550850,
       "threshold": 550000,
       "lv": "2",
-      "sourceTime": "2026-11-29T08:30:52.000Z",
+      "sourceTime": "2026-11-29T09:00:51.000Z",
       "items": [
         {
           "name": "AKS-74U突击步枪",
@@ -320,14 +295,14 @@
           "type": "枪1-枪托"
         },
         {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪1-弹匣"
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪1-枪口"
         },
         {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪1-枪口"
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪1-后握把"
         },
         {
           "name": "AKS-74U突击步枪",
@@ -340,18 +315,18 @@
           "type": "枪2-枪托"
         },
         {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪2-弹匣"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
+          "name": "DTK制退器",
+          "price": 21757,
           "type": "枪2-枪口"
         },
         {
-          "name": "DAS 防弹头盔",
-          "price": 39541,
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪2-后握把"
+        },
+        {
+          "name": "复古摩托头盔 (破损)",
+          "price": 5844,
           "type": "头盔"
         },
         {
@@ -365,300 +340,6 @@
           "type": "背包"
         },
         {
-          "name": "HD3战术胸挂",
-          "price": 4394,
-          "type": "胸挂"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "均衡套装",
-      "cost": 539674,
-      "value": 550762,
-      "threshold": 550000,
-      "lv": "2",
-      "sourceTime": "2026-11-29T08:30:52.000Z",
-      "items": [
-        {
-          "name": "AKS-74U突击步枪",
-          "price": 12068,
-          "type": "枪1"
-        },
-        {
-          "name": "AK19枪托",
-          "price": 15307,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪1-弹匣"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "AKS-74U突击步枪",
-          "price": 12068,
-          "type": "枪2"
-        },
-        {
-          "name": "AK19枪托",
-          "price": 15307,
-          "type": "枪2-枪托"
-        },
-        {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪2-弹匣"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪2-枪口"
-        },
-        {
-          "name": "GT1 战术头盔",
-          "price": 137451,
-          "type": "头盔"
-        },
-        {
-          "name": "轻型防弹衣",
-          "price": 3700,
-          "type": "护甲"
-        },
-        {
-          "name": "MAP侦察背包",
-          "price": 33058,
-          "type": "背包"
-        },
-        {
-          "name": "GIR野战胸挂",
-          "price": 121663,
-          "type": "胸挂"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "胸挂优先",
-      "cost": 540061,
-      "value": 550301,
-      "threshold": 550000,
-      "lv": "2",
-      "sourceTime": "2026-11-29T08:30:52.000Z",
-      "items": [
-        {
-          "name": "AKS-74U突击步枪",
-          "price": 12068,
-          "type": "枪1"
-        },
-        {
-          "name": "AK19枪托",
-          "price": 15307,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪1-弹匣"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "AKS-74U突击步枪",
-          "price": 12068,
-          "type": "枪2"
-        },
-        {
-          "name": "AK19枪托",
-          "price": 15307,
-          "type": "枪2-枪托"
-        },
-        {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪2-弹匣"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪2-枪口"
-        },
-        {
-          "name": "GT1 战术头盔",
-          "price": 137451,
-          "type": "头盔"
-        },
-        {
-          "name": "安保防弹衣 (几乎全新)",
-          "price": 2035,
-          "type": "护甲"
-        },
-        {
-          "name": "雨林猎手背包",
-          "price": 20520,
-          "type": "背包"
-        },
-        {
-          "name": "GIR野战胸挂",
-          "price": 121663,
-          "type": "胸挂"
-        },
-        {
-          "name": "沙漠之鹰",
-          "price": 14590,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "胸挂优先",
-      "cost": 588738,
-      "value": 600501,
-      "threshold": 600000,
-      "lv": "3",
-      "sourceTime": "2026-11-29T08:30:51.000Z",
-      "items": [
-        {
-          "name": "AKS-74U突击步枪",
-          "price": 12068,
-          "type": "枪1"
-        },
-        {
-          "name": "AK19枪托",
-          "price": 15307,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪1-弹匣"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "AKS-74U突击步枪",
-          "price": 12068,
-          "type": "枪2"
-        },
-        {
-          "name": "AK19枪托",
-          "price": 15307,
-          "type": "枪2-枪托"
-        },
-        {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪2-弹匣"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪2-枪口"
-        },
-        {
-          "name": "奔尼帽",
-          "price": 2272,
-          "type": "头盔"
-        },
-        {
-          "name": "MK-2战术背心",
-          "price": 185891,
-          "type": "护甲"
-        },
-        {
-          "name": "雨林猎手背包",
-          "price": 20520,
-          "type": "背包"
-        },
-        {
-          "name": "GIR野战胸挂",
-          "price": 121663,
-          "type": "胸挂"
-        },
-        {
-          "name": "沙漠之鹰",
-          "price": 14590,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "均衡套装",
-      "cost": 589594,
-      "value": 600863,
-      "threshold": 600000,
-      "lv": "3",
-      "sourceTime": "2026-11-29T08:30:51.000Z",
-      "items": [
-        {
-          "name": "AKS-74U突击步枪",
-          "price": 12068,
-          "type": "枪1"
-        },
-        {
-          "name": "AK19枪托",
-          "price": 15307,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪1-弹匣"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "AKS-74U突击步枪",
-          "price": 12068,
-          "type": "枪2"
-        },
-        {
-          "name": "AK19枪托",
-          "price": 15307,
-          "type": "枪2-枪托"
-        },
-        {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪2-弹匣"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪2-枪口"
-        },
-        {
-          "name": "GT1 战术头盔",
-          "price": 137451,
-          "type": "头盔"
-        },
-        {
-          "name": "MK-2战术背心",
-          "price": 185891,
-          "type": "护甲"
-        },
-        {
-          "name": "雨林猎手背包",
-          "price": 20520,
-          "type": "背包"
-        },
-        {
           "name": "便携胸包",
           "price": 1930,
           "type": "胸挂"
@@ -667,12 +348,12 @@
       "source": "准星工具站"
     },
     {
-      "name": "枪械优先",
-      "cost": 592944,
-      "value": 603643,
-      "threshold": 600000,
-      "lv": "3",
-      "sourceTime": "2026-11-29T08:30:51.000Z",
+      "name": "均衡套装",
+      "cost": 539592,
+      "value": 551191,
+      "threshold": 550000,
+      "lv": "2",
+      "sourceTime": "2026-11-29T09:00:51.000Z",
       "items": [
         {
           "name": "AKS-74U突击步枪",
@@ -685,14 +366,14 @@
           "type": "枪1-枪托"
         },
         {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪1-弹匣"
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪1-枪口"
         },
         {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪1-枪口"
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪1-后握把"
         },
         {
           "name": "AKS-74U突击步枪",
@@ -705,14 +386,14 @@
           "type": "枪2-枪托"
         },
         {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪2-弹匣"
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪2-枪口"
         },
         {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪2-枪口"
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪2-后握把"
         },
         {
           "name": "GT1 战术头盔",
@@ -720,70 +401,9 @@
           "type": "头盔"
         },
         {
-          "name": "MK-2战术背心",
-          "price": 185891,
-          "type": "护甲"
-        },
-        {
-          "name": "强袭战术背心",
-          "price": 25800,
-          "type": "胸挂"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "枪械优先",
-      "cost": 766138,
-      "value": 783711,
-      "threshold": 780000,
-      "lv": "5",
-      "sourceTime": "2026-11-29T08:30:54.000Z",
-      "items": [
-        {
-          "name": "AKS-74U突击步枪",
-          "price": 12068,
-          "type": "枪1"
-        },
-        {
-          "name": "AK19枪托",
-          "price": 15307,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪1-弹匣"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "AKS-74U突击步枪",
-          "price": 12068,
-          "type": "枪2"
-        },
-        {
-          "name": "AK19枪托",
-          "price": 15307,
-          "type": "枪2-枪托"
-        },
-        {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪2-弹匣"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪2-枪口"
-        },
-        {
-          "name": "FS复合防弹衣",
-          "price": 400673,
-          "type": "护甲"
+          "name": "运动背包",
+          "price": 3796,
+          "type": "背包"
         },
         {
           "name": "GIR野战胸挂",
@@ -795,11 +415,11 @@
     },
     {
       "name": "胸挂优先",
-      "cost": 766138,
-      "value": 783711,
-      "threshold": 780000,
-      "lv": "5",
-      "sourceTime": "2026-11-29T08:30:54.000Z",
+      "cost": 539592,
+      "value": 551191,
+      "threshold": 550000,
+      "lv": "2",
+      "sourceTime": "2026-11-29T09:00:51.000Z",
       "items": [
         {
           "name": "AKS-74U突击步枪",
@@ -812,14 +432,14 @@
           "type": "枪1-枪托"
         },
         {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪1-弹匣"
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪1-枪口"
         },
         {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪1-枪口"
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪1-后握把"
         },
         {
           "name": "AKS-74U突击步枪",
@@ -832,19 +452,227 @@
           "type": "枪2-枪托"
         },
         {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪2-弹匣"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 69613,
+          "name": "DTK制退器",
+          "price": 21757,
           "type": "枪2-枪口"
         },
         {
-          "name": "FS复合防弹衣",
-          "price": 400673,
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪2-后握把"
+        },
+        {
+          "name": "GT1 战术头盔",
+          "price": 137451,
+          "type": "头盔"
+        },
+        {
+          "name": "运动背包",
+          "price": 3796,
+          "type": "背包"
+        },
+        {
+          "name": "GIR野战胸挂",
+          "price": 121663,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "枪械优先",
+      "cost": 584146,
+      "value": 600520,
+      "threshold": 600000,
+      "lv": "3",
+      "sourceTime": "2026-11-29T09:00:52.000Z",
+      "items": [
+        {
+          "name": "AKS-74U突击步枪",
+          "price": 12068,
+          "type": "枪1"
+        },
+        {
+          "name": "AK19枪托",
+          "price": 15307,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪1-后握把"
+        },
+        {
+          "name": "AKS-74U突击步枪",
+          "price": 12068,
+          "type": "枪2"
+        },
+        {
+          "name": "AK19枪托",
+          "price": 15307,
+          "type": "枪2-枪托"
+        },
+        {
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪2-枪口"
+        },
+        {
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪2-后握把"
+        },
+        {
+          "name": "D6 战术头盔",
+          "price": 54058,
+          "type": "头盔"
+        },
+        {
+          "name": "MK-2战术背心",
+          "price": 185891,
           "type": "护甲"
+        },
+        {
+          "name": "ALS背负系统",
+          "price": 63600,
+          "type": "背包"
+        },
+        {
+          "name": "简易携行弹挂",
+          "price": 3915,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "均衡套装",
+      "cost": 588032,
+      "value": 601070,
+      "threshold": 600000,
+      "lv": "3",
+      "sourceTime": "2026-11-29T09:00:52.000Z",
+      "items": [
+        {
+          "name": "AKS-74U突击步枪",
+          "price": 12068,
+          "type": "枪1"
+        },
+        {
+          "name": "AK19枪托",
+          "price": 15307,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪1-后握把"
+        },
+        {
+          "name": "AKS-74U突击步枪",
+          "price": 12068,
+          "type": "枪2"
+        },
+        {
+          "name": "AK19枪托",
+          "price": 15307,
+          "type": "枪2-枪托"
+        },
+        {
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪2-枪口"
+        },
+        {
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪2-后握把"
+        },
+        {
+          "name": "MK-2战术背心",
+          "price": 185891,
+          "type": "护甲"
+        },
+        {
+          "name": "运动背包",
+          "price": 3796,
+          "type": "背包"
+        },
+        {
+          "name": "GIR野战胸挂",
+          "price": 121663,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "胸挂优先",
+      "cost": 588032,
+      "value": 601070,
+      "threshold": 600000,
+      "lv": "3",
+      "sourceTime": "2026-11-29T09:00:52.000Z",
+      "items": [
+        {
+          "name": "AKS-74U突击步枪",
+          "price": 12068,
+          "type": "枪1"
+        },
+        {
+          "name": "AK19枪托",
+          "price": 15307,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪1-后握把"
+        },
+        {
+          "name": "AKS-74U突击步枪",
+          "price": 12068,
+          "type": "枪2"
+        },
+        {
+          "name": "AK19枪托",
+          "price": 15307,
+          "type": "枪2-枪托"
+        },
+        {
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪2-枪口"
+        },
+        {
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪2-后握把"
+        },
+        {
+          "name": "MK-2战术背心",
+          "price": 185891,
+          "type": "护甲"
+        },
+        {
+          "name": "运动背包",
+          "price": 3796,
+          "type": "背包"
         },
         {
           "name": "GIR野战胸挂",
@@ -856,11 +684,11 @@
     },
     {
       "name": "均衡套装",
-      "cost": 770190,
-      "value": 781348,
+      "cost": 767782,
+      "value": 780341,
       "threshold": 780000,
       "lv": "5",
-      "sourceTime": "2026-11-29T08:30:54.000Z",
+      "sourceTime": "2026-11-29T08:59:54.000Z",
       "items": [
         {
           "name": "AKS-74U突击步枪",
@@ -873,14 +701,14 @@
           "type": "枪1-枪托"
         },
         {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪1-弹匣"
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪1-枪口"
         },
         {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪1-枪口"
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪1-后握把"
         },
         {
           "name": "AKS-74U突击步枪",
@@ -893,14 +721,14 @@
           "type": "枪2-枪托"
         },
         {
-          "name": "AKS-74U延长弹匣45发",
-          "price": 24913,
-          "type": "枪2-弹匣"
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪2-枪口"
         },
         {
-          "name": "轻语战术消音器",
-          "price": 69613,
-          "type": "枪2-枪口"
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪2-后握把"
         },
         {
           "name": "H09 防暴头盔",
@@ -908,14 +736,151 @@
           "type": "头盔"
         },
         {
-          "name": "HT战术背心",
-          "price": 9121,
+          "name": "尼龙防弹衣",
+          "price": 3095,
           "type": "护甲"
         },
         {
-          "name": "MAP侦察背包",
-          "price": 33058,
+          "name": "运动背包",
+          "price": 3796,
           "type": "背包"
+        },
+        {
+          "name": "GIR野战胸挂",
+          "price": 121663,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "胸挂优先",
+      "cost": 767782,
+      "value": 780341,
+      "threshold": 780000,
+      "lv": "5",
+      "sourceTime": "2026-11-29T08:59:54.000Z",
+      "items": [
+        {
+          "name": "AKS-74U突击步枪",
+          "price": 12068,
+          "type": "枪1"
+        },
+        {
+          "name": "AK19枪托",
+          "price": 15307,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪1-后握把"
+        },
+        {
+          "name": "AKS-74U突击步枪",
+          "price": 12068,
+          "type": "枪2"
+        },
+        {
+          "name": "AK19枪托",
+          "price": 15307,
+          "type": "枪2-枪托"
+        },
+        {
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪2-枪口"
+        },
+        {
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪2-后握把"
+        },
+        {
+          "name": "H09 防暴头盔",
+          "price": 362546,
+          "type": "头盔"
+        },
+        {
+          "name": "尼龙防弹衣",
+          "price": 3095,
+          "type": "护甲"
+        },
+        {
+          "name": "运动背包",
+          "price": 3796,
+          "type": "背包"
+        },
+        {
+          "name": "GIR野战胸挂",
+          "price": 121663,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "枪械优先",
+      "cost": 768552,
+      "value": 780241,
+      "threshold": 780000,
+      "lv": "5",
+      "sourceTime": "2026-11-29T08:59:54.000Z",
+      "items": [
+        {
+          "name": "AKS-74U突击步枪",
+          "price": 12068,
+          "type": "枪1"
+        },
+        {
+          "name": "AK19枪托",
+          "price": 15307,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪1-后握把"
+        },
+        {
+          "name": "AKS-74U突击步枪",
+          "price": 12068,
+          "type": "枪2"
+        },
+        {
+          "name": "AK19枪托",
+          "price": 15307,
+          "type": "枪2-枪托"
+        },
+        {
+          "name": "DTK制退器",
+          "price": 21757,
+          "type": "枪2-枪口"
+        },
+        {
+          "name": "AK镂空握把",
+          "price": 89209,
+          "type": "枪2-后握把"
+        },
+        {
+          "name": "H09 防暴头盔",
+          "price": 362546,
+          "type": "头盔"
+        },
+        {
+          "name": "TG战术防弹衣 (破损)",
+          "price": 7661,
+          "type": "护甲"
         },
         {
           "name": "GIR野战胸挂",
@@ -2548,26 +2513,6 @@
       "source": "准星工具站"
     },
     {
-      "name": "7.62x54R SNB",
-      "station": "工作台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 4,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": ".338 Lap Mag AP",
-      "station": "工作台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 4,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
       "name": ".50 BMG M10 RAZOR",
       "station": "工作台",
       "profit": 0,
@@ -2588,7 +2533,7 @@
       "source": "准星工具站"
     },
     {
-      "name": "6.8x51mm AP",
+      "name": "7.62x51mm M61",
       "station": "工作台",
       "profit": 0,
       "hourly": 0,
@@ -2608,7 +2553,27 @@
       "source": "准星工具站"
     },
     {
-      "name": "7.62x51mm M61",
+      "name": "7.62x54R SNB",
+      "station": "工作台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 4,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": ".338 Lap Mag AP",
+      "station": "工作台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 4,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "6.8x51mm AP",
       "station": "工作台",
       "profit": 0,
       "hourly": 0,
@@ -3118,17 +3083,7 @@
       "source": "准星工具站"
     },
     {
-      "name": "金刚防弹衣",
-      "station": "防具台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 12,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "特里克MAS2.0装甲",
+      "name": "GTO重型战术包",
       "station": "防具台",
       "profit": 0,
       "hourly": 0,
@@ -3148,16 +3103,6 @@
       "source": "准星工具站"
     },
     {
-      "name": "GT5 指挥官头盔",
-      "station": "防具台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 12,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
       "name": "H70 夜视精英头盔",
       "station": "防具台",
       "profit": 0,
@@ -3168,7 +3113,17 @@
       "source": "准星工具站"
     },
     {
-      "name": "GTO重型战术包",
+      "name": "GT5 指挥官头盔",
+      "station": "防具台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 12,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "金刚防弹衣",
       "station": "防具台",
       "profit": 0,
       "hourly": 0,
@@ -3179,6 +3134,16 @@
     },
     {
       "name": "DICH-9重型头盔",
+      "station": "防具台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 12,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "特里克MAS2.0装甲",
       "station": "防具台",
       "profit": 0,
       "hourly": 0,
