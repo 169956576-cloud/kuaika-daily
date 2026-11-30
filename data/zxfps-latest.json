@@ -3,41 +3,92 @@
   "provider": "zxfps",
   "source": "准星工具站",
   "sourceURL": "https://tool.zxfps.com",
-  "fetchedAt": "2026-11-30T00:31:25.664Z",
+  "fetchedAt": "2026-11-30T01:01:37.325Z",
   "builds": [
     {
-      "name": "枪械优先",
-      "cost": 90582,
-      "value": 113792,
+      "name": "均衡套装",
+      "cost": 86713,
+      "value": 112780,
       "threshold": 112500,
       "lv": "0",
-      "sourceTime": "2026-11-30T00:26:43.000Z",
+      "sourceTime": "2026-11-30T00:59:43.000Z",
       "items": [
         {
           "name": "M249轻机枪",
           "price": 48718,
+          "type": "枪械1"
+        },
+        {
+          "name": "M249导轨护木",
+          "price": 17965,
+          "type": "枪械1-护木"
+        },
+        {
+          "name": "战术快拆背包",
+          "price": 9000,
+          "type": "背包"
+        },
+        {
+          "name": "便携胸包",
+          "price": 1930,
+          "type": "胸挂"
+        },
+        {
+          "name": "M1911",
+          "price": 9100,
+          "type": "手枪"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "枪械优先",
+      "cost": 90686,
+      "value": 113395,
+      "threshold": 112500,
+      "lv": "0",
+      "sourceTime": "2026-11-30T00:59:43.000Z",
+      "items": [
+        {
+          "name": "野牛冲锋枪",
+          "price": 12101,
           "type": "枪1"
         },
         {
-          "name": "M157火控光学系统",
-          "price": 41864,
+          "name": "闪电导轨枪托",
+          "price": 28860,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "野牛伞兵短枪管",
+          "price": 15922,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "ACOG精准六倍镜",
+          "price": 33803,
           "type": "枪1-瞄具"
         }
       ],
       "source": "准星工具站"
     },
     {
-      "name": "均衡套装",
-      "cost": 92668,
-      "value": 112759,
+      "name": "胸挂优先",
+      "cost": 90696,
+      "value": 112724,
       "threshold": 112500,
       "lv": "0",
-      "sourceTime": "2026-11-30T00:26:43.000Z",
+      "sourceTime": "2026-11-30T00:59:43.000Z",
       "items": [
         {
-          "name": "SR-3M紧凑突击步枪",
-          "price": 75693,
+          "name": "M249轻机枪",
+          "price": 48718,
           "type": "枪械1"
+        },
+        {
+          "name": "安保头盔 (几乎全新)",
+          "price": 1583,
+          "type": "头盔"
         },
         {
           "name": "安保防弹衣 (几乎全新)",
@@ -45,599 +96,65 @@
           "type": "护甲"
         },
         {
-          "name": "斜挎包",
-          "price": 2625,
-          "type": "背包"
-        },
-        {
-          "name": "尼龙挎包",
-          "price": 3310,
-          "type": "胸挂"
-        },
-        {
-          "name": "M1911",
-          "price": 9100,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "胸挂优先",
-      "cost": 100128,
-      "value": 112709,
-      "threshold": 112500,
-      "lv": "0",
-      "sourceTime": "2026-11-30T00:26:43.000Z",
-      "items": [
-        {
-          "name": "AKM突击步枪",
-          "price": 75102,
-          "type": "枪械1"
-        },
-        {
-          "name": "老式钢盔 (破损)",
-          "price": 1147,
-          "type": "头盔"
-        },
-        {
-          "name": "旅行背包",
-          "price": 4962,
+          "name": "MAP侦察背包",
+          "price": 28638,
           "type": "背包"
         },
         {
           "name": "G01战术弹挂",
           "price": 9817,
           "type": "胸挂"
-        },
-        {
-          "name": "M1911",
-          "price": 9100,
-          "type": "手枪"
         }
       ],
       "source": "准星工具站"
     },
     {
       "name": "枪械优先",
-      "cost": 146673,
-      "value": 193765,
+      "cost": 144706,
+      "value": 188484,
       "threshold": 187500,
       "lv": "1",
-      "sourceTime": "2026-11-30T00:26:43.000Z",
+      "sourceTime": "2026-11-30T00:59:44.000Z",
       "items": [
         {
-          "name": "Mini-14射手步枪",
-          "price": 39668,
+          "name": "PKM通用机枪",
+          "price": 82073,
           "type": "枪1"
         },
         {
-          "name": "Mini-14增强枪管",
-          "price": 19228,
-          "type": "枪1-枪管"
+          "name": "PKM泽宁特枪托",
+          "price": 37069,
+          "type": "枪1-枪托"
         },
         {
-          "name": "6/12神射手变倍狙击镜",
-          "price": 33429,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "Mini-14先进枪身系统",
-          "price": 22185,
-          "type": "枪1-护木"
-        },
-        {
-          "name": "Mini-14 30发弹匣",
-          "price": 32163,
+          "name": "PKM扩容弹箱",
+          "price": 25564,
           "type": "枪1-弹匣"
         }
       ],
       "source": "准星工具站"
     },
     {
-      "name": "胸挂优先",
-      "cost": 149718,
-      "value": 188405,
+      "name": "均衡套装",
+      "cost": 148834,
+      "value": 187727,
       "threshold": 187500,
       "lv": "1",
-      "sourceTime": "2026-11-30T00:26:43.000Z",
+      "sourceTime": "2026-11-30T00:59:44.000Z",
       "items": [
         {
-          "name": "SMG-45冲锋枪",
-          "price": 42656,
+          "name": "QJB201轻机枪",
+          "price": 82073,
           "type": "枪械1"
         },
         {
-          "name": "SMG45竹鼠短枪管",
-          "price": 39951,
-          "type": "枪械1-枪管"
+          "name": "ACOG精准六倍镜",
+          "price": 33803,
+          "type": "枪械1-瞄具"
         },
         {
-          "name": "SMG45 40发扩容弹匣",
-          "price": 24750,
-          "type": "枪械1-弹匣"
-        },
-        {
-          "name": "防暴头盔 (破损)",
-          "price": 10334,
-          "type": "头盔"
-        },
-        {
-          "name": "3H战术背包",
-          "price": 13110,
-          "type": "背包"
-        },
-        {
-          "name": "G01战术弹挂",
-          "price": 9817,
-          "type": "胸挂"
-        },
-        {
-          "name": "M1911",
-          "price": 9100,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "均衡套装",
-      "cost": 152929,
-      "value": 187706,
-      "threshold": 187500,
-      "lv": "1",
-      "sourceTime": "2026-11-30T00:26:43.000Z",
-      "items": [
-        {
-          "name": "SR-3M紧凑突击步枪",
-          "price": 75693,
-          "type": "枪械1"
-        },
-        {
-          "name": "俄系冲锋枪精密消音器",
-          "price": 42361,
-          "type": "枪械1-枪口"
-        },
-        {
-          "name": "奔尼帽 (几乎全新)",
-          "price": 1843,
-          "type": "头盔"
-        },
-        {
-          "name": "MAP侦察背包",
-          "price": 28638,
-          "type": "背包"
-        },
-        {
-          "name": "HD3战术胸挂",
-          "price": 4394,
-          "type": "胸挂"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "枪械优先",
-      "cost": 443586,
-      "value": 550341,
-      "threshold": 550000,
-      "lv": "2",
-      "sourceTime": "2026-11-30T00:26:47.000Z",
-      "items": [
-        {
-          "name": "Mini-14射手步枪",
-          "price": 39668,
-          "type": "枪1"
-        },
-        {
-          "name": "Mini-14增强枪管",
-          "price": 19228,
-          "type": "枪1-枪管"
-        },
-        {
-          "name": "灵眼6/12弹道计算狙击镜",
-          "price": 69862,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "Mini-14先进枪身系统",
-          "price": 22185,
-          "type": "枪1-护木"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 62473,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "Mini-14 30发弹匣",
-          "price": 32163,
-          "type": "枪1-弹匣"
-        },
-        {
-          "name": "Mini-14射手步枪",
-          "price": 39668,
-          "type": "枪2"
-        },
-        {
-          "name": "灵眼6/12弹道计算狙击镜",
-          "price": 69862,
-          "type": "枪械2-瞄具"
-        },
-        {
-          "name": "Mini-14先进枪身系统",
-          "price": 22185,
-          "type": "枪械2-护木"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 62473,
-          "type": "枪械2-枪口"
-        },
-        {
-          "name": "老式钢盔 (几乎全新)",
-          "price": 1194,
-          "type": "头盔"
-        },
-        {
-          "name": "斜挎包",
-          "price": 2625,
-          "type": "背包"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "均衡套装",
-      "cost": 451242,
-      "value": 550226,
-      "threshold": 550000,
-      "lv": "2",
-      "sourceTime": "2026-11-30T00:26:47.000Z",
-      "items": [
-        {
-          "name": "VSS射手步枪",
-          "price": 48488,
-          "type": "枪1"
-        },
-        {
-          "name": "VSS精英一体枪托",
-          "price": 60405,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "灵眼6/12弹道计算狙击镜",
-          "price": 69862,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "VSS 45发弹匣",
-          "price": 67551,
-          "type": "枪1-弹匣"
-        },
-        {
-          "name": "VSS射手步枪",
-          "price": 48488,
-          "type": "枪2"
-        },
-        {
-          "name": "VSS精英一体枪托",
-          "price": 60405,
-          "type": "枪械2-枪托"
-        },
-        {
-          "name": "DAS 防弹头盔",
-          "price": 32466,
-          "type": "头盔"
-        },
-        {
-          "name": "制式防弹背心",
-          "price": 31339,
-          "type": "护甲"
-        },
-        {
-          "name": "MAP侦察背包",
-          "price": 28638,
-          "type": "背包"
-        },
-        {
-          "name": "HK3便携胸挂",
-          "price": 3600,
-          "type": "胸挂"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "胸挂优先",
-      "cost": 461095,
-      "value": 550234,
-      "threshold": 550000,
-      "lv": "2",
-      "sourceTime": "2026-11-30T00:26:47.000Z",
-      "items": [
-        {
-          "name": "SVD狙击步枪",
-          "price": 91800,
-          "type": "枪1"
-        },
-        {
-          "name": "灵眼6/12弹道计算狙击镜",
-          "price": 69862,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "SVD黑刺超长枪管",
-          "price": 33445,
-          "type": "枪1-枪管"
-        },
-        {
-          "name": "共鸣狙击枪消音器",
-          "price": 94830,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "DAS 防弹头盔",
-          "price": 32466,
-          "type": "头盔"
-        },
-        {
-          "name": "轻型防弹衣 (破损)",
-          "price": 2589,
-          "type": "护甲"
-        },
-        {
-          "name": "3H战术背包",
-          "price": 13110,
-          "type": "背包"
-        },
-        {
-          "name": "GIR野战胸挂",
-          "price": 113893,
-          "type": "胸挂"
-        },
-        {
-          "name": "M1911",
-          "price": 9100,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "枪械优先",
-      "cost": 476098,
-      "value": 601458,
-      "threshold": 600000,
-      "lv": "3",
-      "sourceTime": "2026-11-30T00:26:48.000Z",
-      "items": [
-        {
-          "name": "PSG-1射手步枪",
-          "price": 78300,
-          "type": "枪1"
-        },
-        {
-          "name": "灵眼6/12弹道计算狙击镜",
-          "price": 69862,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "影袭托芯枪托",
-          "price": 42718,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "G3加强长枪管组合",
-          "price": 21381,
-          "type": "枪1-枪管"
-        },
-        {
-          "name": "共鸣狙击枪消音器",
-          "price": 94830,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "PSG-1射手步枪",
-          "price": 78300,
-          "type": "枪2"
-        },
-        {
-          "name": "灵眼6/12弹道计算狙击镜",
-          "price": 69862,
-          "type": "枪械2-瞄具"
-        },
-        {
-          "name": "防暴头盔 (破损)",
-          "price": 10334,
-          "type": "头盔"
-        },
-        {
-          "name": "摩托马甲 (破损)",
-          "price": 1411,
-          "type": "护甲"
-        },
-        {
-          "name": "M1911",
-          "price": 9100,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "均衡套装",
-      "cost": 480796,
-      "value": 600218,
-      "threshold": 600000,
-      "lv": "3",
-      "sourceTime": "2026-11-30T00:26:48.000Z",
-      "items": [
-        {
-          "name": "PSG-1射手步枪",
-          "price": 78300,
-          "type": "枪1"
-        },
-        {
-          "name": "灵眼6/12弹道计算狙击镜",
-          "price": 69862,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "影袭托芯枪托",
-          "price": 42718,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "G3加强长枪管组合",
-          "price": 21381,
-          "type": "枪1-枪管"
-        },
-        {
-          "name": "共鸣狙击枪消音器",
-          "price": 94830,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "PSG-1射手步枪",
-          "price": 78300,
-          "type": "枪2"
-        },
-        {
-          "name": "老式钢盔 (几乎全新)",
-          "price": 1194,
-          "type": "头盔"
-        },
-        {
-          "name": "武士防弹背心",
-          "price": 87192,
-          "type": "护甲"
-        },
-        {
-          "name": "斜挎包",
-          "price": 2625,
-          "type": "背包"
-        },
-        {
-          "name": "HD3战术胸挂",
-          "price": 4394,
-          "type": "胸挂"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "胸挂优先",
-      "cost": 506999,
-      "value": 600967,
-      "threshold": 600000,
-      "lv": "3",
-      "sourceTime": "2026-11-30T00:26:48.000Z",
-      "items": [
-        {
-          "name": "PSG-1射手步枪",
-          "price": 78300,
-          "type": "枪1"
-        },
-        {
-          "name": "灵眼6/12弹道计算狙击镜",
-          "price": 69862,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "影袭托芯枪托",
-          "price": 42718,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "G3加强长枪管组合",
-          "price": 21381,
-          "type": "枪1-枪管"
-        },
-        {
-          "name": "共鸣狙击枪消音器",
-          "price": 94830,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "DAS 防弹头盔",
-          "price": 32466,
-          "type": "头盔"
-        },
-        {
-          "name": "制式防弹背心",
-          "price": 31339,
-          "type": "护甲"
-        },
-        {
-          "name": "3H战术背包",
-          "price": 13110,
-          "type": "背包"
-        },
-        {
-          "name": "GIR野战胸挂",
-          "price": 113893,
-          "type": "胸挂"
-        },
-        {
-          "name": "M1911",
-          "price": 9100,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "均衡套装",
-      "cost": 622791,
-      "value": 780983,
-      "threshold": 780000,
-      "lv": "5",
-      "sourceTime": "2026-11-30T00:26:51.000Z",
-      "items": [
-        {
-          "name": "SVD狙击步枪",
-          "price": 91800,
-          "type": "枪1"
-        },
-        {
-          "name": "灵眼6/12弹道计算狙击镜",
-          "price": 69862,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "SVD黑刺超长枪管",
-          "price": 33445,
-          "type": "枪1-枪管"
-        },
-        {
-          "name": "共鸣狙击枪消音器",
-          "price": 94830,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "SVD狙击步枪",
-          "price": 91800,
-          "type": "枪2"
-        },
-        {
-          "name": "灵眼6/12弹道计算狙击镜",
-          "price": 69862,
-          "type": "枪械2-瞄具"
-        },
-        {
-          "name": "SVD黑刺超长枪管",
-          "price": 33445,
-          "type": "枪械2-枪管"
-        },
-        {
-          "name": "防暴头盔",
-          "price": 19987,
-          "type": "头盔"
-        },
-        {
-          "name": "武士防弹背心",
-          "price": 87192,
+          "name": "安保防弹衣",
+          "price": 2390,
           "type": "护甲"
         },
         {
@@ -654,66 +171,107 @@
       "source": "准星工具站"
     },
     {
-      "name": "枪械优先",
-      "cost": 626592,
-      "value": 780282,
-      "threshold": 780000,
-      "lv": "5",
-      "sourceTime": "2026-11-30T00:26:51.000Z",
+      "name": "胸挂优先",
+      "cost": 149804,
+      "value": 187704,
+      "threshold": 187500,
+      "lv": "1",
+      "sourceTime": "2026-11-30T00:59:44.000Z",
       "items": [
         {
-          "name": "PSG-1射手步枪",
-          "price": 78300,
+          "name": "P90冲锋枪",
+          "price": 54855,
+          "type": "枪械1"
+        },
+        {
+          "name": "P90猎豹重枪管",
+          "price": 37179,
+          "type": "枪械1-枪管"
+        },
+        {
+          "name": "奔尼帽 (破损)",
+          "price": 1518,
+          "type": "头盔"
+        },
+        {
+          "name": "安保防弹衣 (几乎全新)",
+          "price": 1940,
+          "type": "护甲"
+        },
+        {
+          "name": "生存战术背包",
+          "price": 44495,
+          "type": "背包"
+        },
+        {
+          "name": "G01战术弹挂",
+          "price": 9817,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "枪械优先",
+      "cost": 438510,
+      "value": 550252,
+      "threshold": 550000,
+      "lv": "2",
+      "sourceTime": "2026-11-30T00:59:47.000Z",
+      "items": [
+        {
+          "name": "SVCH精确射手步枪",
+          "price": 62423,
           "type": "枪1"
         },
         {
           "name": "灵眼6/12弹道计算狙击镜",
-          "price": 69862,
+          "price": 72272,
           "type": "枪1-瞄具"
         },
         {
-          "name": "影袭托芯枪托",
-          "price": 42718,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "G3加强长枪管组合",
-          "price": 21381,
-          "type": "枪1-枪管"
-        },
-        {
-          "name": "共鸣狙击枪消音器",
-          "price": 94830,
+          "name": "轻语战术消音器",
+          "price": 60688,
           "type": "枪1-枪口"
         },
         {
-          "name": "PSG-1射手步枪",
-          "price": 78300,
+          "name": "SVCH碳纤长枪管",
+          "price": 28502,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "SVCH支点后托",
+          "price": 37264,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "SVCH精确射手步枪",
+          "price": 62423,
           "type": "枪2"
         },
         {
+          "name": "SVCH碳纤长枪管",
+          "price": 28502,
+          "type": "枪械2-枪管"
+        },
+        {
           "name": "灵眼6/12弹道计算狙击镜",
-          "price": 69862,
-          "type": "枪2-瞄具"
+          "price": 72272,
+          "type": "枪械2-瞄具"
         },
         {
-          "name": "影袭托芯枪托",
-          "price": 42718,
-          "type": "枪2-枪托"
+          "name": "老式钢盔 (几乎全新)",
+          "price": 1194,
+          "type": "头盔"
         },
         {
-          "name": "G3加强长枪管组合",
-          "price": 21381,
-          "type": "枪2-枪管"
+          "name": "安保防弹衣 (几乎全新)",
+          "price": 1940,
+          "type": "护甲"
         },
         {
-          "name": "共鸣狙击枪消音器",
-          "price": 94830,
-          "type": "枪2-枪口"
-        },
-        {
-          "name": "尼龙挎包",
-          "price": 3310,
+          "name": "便携胸包",
+          "price": 1930,
           "type": "胸挂"
         },
         {
@@ -725,27 +283,17 @@
       "source": "准星工具站"
     },
     {
-      "name": "胸挂优先",
-      "cost": 644201,
-      "value": 781635,
-      "threshold": 780000,
-      "lv": "5",
-      "sourceTime": "2026-11-30T00:26:51.000Z",
+      "name": "均衡套装",
+      "cost": 449247,
+      "value": 550584,
+      "threshold": 550000,
+      "lv": "2",
+      "sourceTime": "2026-11-30T00:59:47.000Z",
       "items": [
         {
           "name": "PSG-1射手步枪",
-          "price": 78300,
+          "price": 81000,
           "type": "枪1"
-        },
-        {
-          "name": "灵眼6/12弹道计算狙击镜",
-          "price": 69862,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "影袭托芯枪托",
-          "price": 42718,
-          "type": "枪1-枪托"
         },
         {
           "name": "G3加强长枪管组合",
@@ -753,14 +301,65 @@
           "type": "枪1-枪管"
         },
         {
-          "name": "共鸣狙击枪消音器",
-          "price": 94830,
+          "name": "轻语战术消音器",
+          "price": 60688,
           "type": "枪1-枪口"
         },
         {
-          "name": "PSG-1射手步枪",
-          "price": 78300,
-          "type": "枪2"
+          "name": "闪电导轨枪托",
+          "price": 28860,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "八倍先进热成像狙击镜",
+          "price": 160490,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "老式钢盔 (破损)",
+          "price": 1147,
+          "type": "头盔"
+        },
+        {
+          "name": "生存战术背包",
+          "price": 44495,
+          "type": "背包"
+        },
+        {
+          "name": "突击者战术背心",
+          "price": 51186,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "胸挂优先",
+      "cost": 472081,
+      "value": 550352,
+      "threshold": 550000,
+      "lv": "2",
+      "sourceTime": "2026-11-30T00:59:47.000Z",
+      "items": [
+        {
+          "name": "P90冲锋枪",
+          "price": 54855,
+          "type": "枪1"
+        },
+        {
+          "name": "轻语战术消音器",
+          "price": 60688,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "P90重攻长枪管",
+          "price": 37343,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "先进白热成像战斗瞄准镜",
+          "price": 128338,
+          "type": "枪1-瞄具"
         },
         {
           "name": "防暴头盔",
@@ -768,18 +367,399 @@
           "type": "头盔"
         },
         {
-          "name": "武士防弹背心",
-          "price": 87192,
+          "name": "射手战术背心",
+          "price": 47842,
           "type": "护甲"
+        },
+        {
+          "name": "斜挎包",
+          "price": 2625,
+          "type": "背包"
+        },
+        {
+          "name": "GIR野战胸挂",
+          "price": 111303,
+          "type": "胸挂"
+        },
+        {
+          "name": "M1911",
+          "price": 9100,
+          "type": "手枪"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "均衡套装",
+      "cost": 476748,
+      "value": 600213,
+      "threshold": 600000,
+      "lv": "3",
+      "sourceTime": "2026-11-30T00:59:48.000Z",
+      "items": [
+        {
+          "name": "SVCH精确射手步枪",
+          "price": 62423,
+          "type": "枪1"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 72272,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "轻语战术消音器",
+          "price": 60688,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "SVCH碳纤长枪管",
+          "price": 28502,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "SVCH支点后托",
+          "price": 37264,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "SVCH精确射手步枪",
+          "price": 62423,
+          "type": "枪2"
+        },
+        {
+          "name": "SVCH碳纤长枪管",
+          "price": 28502,
+          "type": "枪械2-枪管"
+        },
+        {
+          "name": "老式钢盔 (几乎全新)",
+          "price": 1194,
+          "type": "头盔"
+        },
+        {
+          "name": "突击手防弹背心",
+          "price": 109970,
+          "type": "护甲"
+        },
+        {
+          "name": "战术快拆背包",
+          "price": 9000,
+          "type": "背包"
+        },
+        {
+          "name": "通用战术胸挂",
+          "price": 4510,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "枪械优先",
+      "cost": 489419,
+      "value": 600419,
+      "threshold": 600000,
+      "lv": "3",
+      "sourceTime": "2026-11-30T00:59:48.000Z",
+      "items": [
+        {
+          "name": "PKM通用机枪",
+          "price": 82073,
+          "type": "枪1"
+        },
+        {
+          "name": "PKM扩容弹箱",
+          "price": 25564,
+          "type": "枪1-弹匣"
+        },
+        {
+          "name": "AK镂空握把",
+          "price": 76714,
+          "type": "枪1-后握把"
+        },
+        {
+          "name": "轻语战术消音器",
+          "price": 60688,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "闪电导轨枪托",
+          "price": 28860,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "先进白热成像战斗瞄准镜",
+          "price": 128338,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "PKM通用机枪",
+          "price": 82073,
+          "type": "枪2"
+        },
+        {
+          "name": "老式钢盔 (几乎全新)",
+          "price": 1194,
+          "type": "头盔"
+        },
+        {
+          "name": "简易携行弹挂",
+          "price": 3915,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "胸挂优先",
+      "cost": 510036,
+      "value": 600203,
+      "threshold": 600000,
+      "lv": "3",
+      "sourceTime": "2026-11-30T00:59:48.000Z",
+      "items": [
+        {
+          "name": "SVCH精确射手步枪",
+          "price": 62423,
+          "type": "枪1"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 72272,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "轻语战术消音器",
+          "price": 60688,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "SVCH碳纤长枪管",
+          "price": 28502,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "SVCH支点后托",
+          "price": 37264,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "SVCH精确射手步枪",
+          "price": 62423,
+          "type": "枪2"
+        },
+        {
+          "name": "H01 战术头盔 (破损)",
+          "price": 5109,
+          "type": "头盔"
+        },
+        {
+          "name": "射手战术背心",
+          "price": 47842,
+          "type": "护甲"
+        },
+        {
+          "name": "3H战术背包",
+          "price": 13110,
+          "type": "背包"
+        },
+        {
+          "name": "GIR野战胸挂",
+          "price": 111303,
+          "type": "胸挂"
+        },
+        {
+          "name": "M1911",
+          "price": 9100,
+          "type": "手枪"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "均衡套装",
+      "cost": 622678,
+      "value": 780208,
+      "threshold": 780000,
+      "lv": "5",
+      "sourceTime": "2026-11-30T00:59:51.000Z",
+      "items": [
+        {
+          "name": "SVCH精确射手步枪",
+          "price": 62423,
+          "type": "枪1"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 72272,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "轻语战术消音器",
+          "price": 60688,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "SVCH碳纤长枪管",
+          "price": 28502,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "SVCH支点后托",
+          "price": 37264,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "SVCH精确射手步枪",
+          "price": 62423,
+          "type": "枪2"
+        },
+        {
+          "name": "SVCH碳纤长枪管",
+          "price": 28502,
+          "type": "枪械2-枪管"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 72272,
+          "type": "枪械2-瞄具"
+        },
+        {
+          "name": "轻语战术消音器",
+          "price": 60688,
+          "type": "枪械2-枪口"
+        },
+        {
+          "name": "安保头盔",
+          "price": 1948,
+          "type": "头盔"
+        },
+        {
+          "name": "突击手防弹背心",
+          "price": 109970,
+          "type": "护甲"
+        },
+        {
+          "name": "运动背包",
+          "price": 3796,
+          "type": "背包"
+        },
+        {
+          "name": "强袭战术背心",
+          "price": 21930,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "枪械优先",
+      "cost": 634101,
+      "value": 780792,
+      "threshold": 780000,
+      "lv": "5",
+      "sourceTime": "2026-11-30T00:59:51.000Z",
+      "items": [
+        {
+          "name": "PSG-1射手步枪",
+          "price": 81000,
+          "type": "枪1"
+        },
+        {
+          "name": "G3加强长枪管组合",
+          "price": 21381,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "轻语战术消音器",
+          "price": 60688,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "闪电导轨枪托",
+          "price": 28860,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "八倍先进热成像狙击镜",
+          "price": 160490,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "PSG-1射手步枪",
+          "price": 81000,
+          "type": "枪2"
+        },
+        {
+          "name": "八倍先进热成像狙击镜",
+          "price": 160490,
+          "type": "枪械2-瞄具"
+        },
+        {
+          "name": "防暴头盔 (破损)",
+          "price": 11554,
+          "type": "头盔"
         },
         {
           "name": "MAP侦察背包",
           "price": 28638,
           "type": "背包"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "胸挂优先",
+      "cost": 640914,
+      "value": 780550,
+      "threshold": 780000,
+      "lv": "5",
+      "sourceTime": "2026-11-30T00:59:51.000Z",
+      "items": [
+        {
+          "name": "PSG-1射手步枪",
+          "price": 81000,
+          "type": "枪1"
+        },
+        {
+          "name": "G3加强长枪管组合",
+          "price": 21381,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "轻语战术消音器",
+          "price": 60688,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "闪电导轨枪托",
+          "price": 28860,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "八倍先进热成像狙击镜",
+          "price": 160490,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "PSG-1射手步枪",
+          "price": 81000,
+          "type": "枪2"
+        },
+        {
+          "name": "武士防弹背心",
+          "price": 84467,
+          "type": "护甲"
+        },
+        {
+          "name": "斜挎包",
+          "price": 2625,
+          "type": "背包"
         },
         {
           "name": "GIR野战胸挂",
-          "price": 113893,
+          "price": 111303,
           "type": "胸挂"
         },
         {
@@ -1293,7 +1273,7 @@
       "source": "准星工具站"
     },
     {
-      "name": "微型红点瞄准镜",
+      "name": "XRO快速反应瞄准镜",
       "station": "技术中心",
       "profit": 972,
       "hourly": 162,
@@ -1303,7 +1283,7 @@
       "source": "准星工具站"
     },
     {
-      "name": "XRO快速反应瞄准镜",
+      "name": "微型红点瞄准镜",
       "station": "技术中心",
       "profit": 972,
       "hourly": 162,
@@ -1583,7 +1563,7 @@
       "source": "准星工具站"
     },
     {
-      "name": "侧置XRO快速反应瞄准镜",
+      "name": "侧置战斗红点瞄准镜",
       "station": "技术中心",
       "profit": -5303,
       "hourly": -883,
@@ -1593,7 +1573,7 @@
       "source": "准星工具站"
     },
     {
-      "name": "侧置战斗红点瞄准镜",
+      "name": "侧置XRO快速反应瞄准镜",
       "station": "技术中心",
       "profit": -5303,
       "hourly": -883,
@@ -2403,27 +2383,17 @@
       "source": "准星工具站"
     },
     {
-      "name": "6.8x51mm AP",
-      "station": "工作台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 4,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "7.62x54R SNB",
-      "station": "工作台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 4,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
       "name": ".50 BMG M903 SLAP",
+      "station": "工作台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 4,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "7.62x51mm M61",
       "station": "工作台",
       "profit": 0,
       "hourly": 0,
@@ -2443,7 +2413,17 @@
       "source": "准星工具站"
     },
     {
-      "name": ".338 Lap Mag AP",
+      "name": "7.62x54R SNB",
+      "station": "工作台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 4,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "6.8x51mm AP",
       "station": "工作台",
       "profit": 0,
       "hourly": 0,
@@ -2463,7 +2443,7 @@
       "source": "准星工具站"
     },
     {
-      "name": "7.62x51mm M61",
+      "name": ".338 Lap Mag AP",
       "station": "工作台",
       "profit": 0,
       "hourly": 0,
@@ -2983,37 +2963,7 @@
       "source": "准星工具站"
     },
     {
-      "name": "特里克MAS2.0装甲",
-      "station": "防具台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 12,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "GTO重型战术包",
-      "station": "防具台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 12,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "D7战术背包",
-      "station": "防具台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 12,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "H70 夜视精英头盔",
+      "name": "GT5 指挥官头盔",
       "station": "防具台",
       "profit": 0,
       "hourly": 0,
@@ -3033,7 +2983,37 @@
       "source": "准星工具站"
     },
     {
-      "name": "GT5 指挥官头盔",
+      "name": "金刚防弹衣",
+      "station": "防具台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 12,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "D7战术背包",
+      "station": "防具台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 12,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "GTO重型战术包",
+      "station": "防具台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 12,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "特里克MAS2.0装甲",
       "station": "防具台",
       "profit": 0,
       "hourly": 0,
@@ -3053,7 +3033,7 @@
       "source": "准星工具站"
     },
     {
-      "name": "金刚防弹衣",
+      "name": "H70 夜视精英头盔",
       "station": "防具台",
       "profit": 0,
       "hourly": 0,
