@@ -3,30 +3,647 @@
   "provider": "zxfps",
   "source": "准星工具站",
   "sourceURL": "https://tool.zxfps.com",
-  "fetchedAt": "2026-11-30T00:01:22.347Z",
+  "fetchedAt": "2026-11-30T00:31:25.664Z",
   "builds": [
     {
-      "name": "均衡套装",
-      "cost": 84588,
-      "value": 112717,
+      "name": "枪械优先",
+      "cost": 90582,
+      "value": 113792,
       "threshold": 112500,
       "lv": "0",
-      "sourceTime": "2026-11-29T23:59:43.000Z",
+      "sourceTime": "2026-11-30T00:26:43.000Z",
       "items": [
         {
-          "name": "QJB201轻机枪",
-          "price": 75993,
+          "name": "M249轻机枪",
+          "price": 48718,
+          "type": "枪1"
+        },
+        {
+          "name": "M157火控光学系统",
+          "price": 41864,
+          "type": "枪1-瞄具"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "均衡套装",
+      "cost": 92668,
+      "value": 112759,
+      "threshold": 112500,
+      "lv": "0",
+      "sourceTime": "2026-11-30T00:26:43.000Z",
+      "items": [
+        {
+          "name": "SR-3M紧凑突击步枪",
+          "price": 75693,
           "type": "枪械1"
         },
         {
-          "name": "复古摩托头盔 (破损)",
-          "price": 5254,
+          "name": "安保防弹衣 (几乎全新)",
+          "price": 1940,
+          "type": "护甲"
+        },
+        {
+          "name": "斜挎包",
+          "price": 2625,
+          "type": "背包"
+        },
+        {
+          "name": "尼龙挎包",
+          "price": 3310,
+          "type": "胸挂"
+        },
+        {
+          "name": "M1911",
+          "price": 9100,
+          "type": "手枪"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "胸挂优先",
+      "cost": 100128,
+      "value": 112709,
+      "threshold": 112500,
+      "lv": "0",
+      "sourceTime": "2026-11-30T00:26:43.000Z",
+      "items": [
+        {
+          "name": "AKM突击步枪",
+          "price": 75102,
+          "type": "枪械1"
+        },
+        {
+          "name": "老式钢盔 (破损)",
+          "price": 1147,
+          "type": "头盔"
+        },
+        {
+          "name": "旅行背包",
+          "price": 4962,
+          "type": "背包"
+        },
+        {
+          "name": "G01战术弹挂",
+          "price": 9817,
+          "type": "胸挂"
+        },
+        {
+          "name": "M1911",
+          "price": 9100,
+          "type": "手枪"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "枪械优先",
+      "cost": 146673,
+      "value": 193765,
+      "threshold": 187500,
+      "lv": "1",
+      "sourceTime": "2026-11-30T00:26:43.000Z",
+      "items": [
+        {
+          "name": "Mini-14射手步枪",
+          "price": 39668,
+          "type": "枪1"
+        },
+        {
+          "name": "Mini-14增强枪管",
+          "price": 19228,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "6/12神射手变倍狙击镜",
+          "price": 33429,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "Mini-14先进枪身系统",
+          "price": 22185,
+          "type": "枪1-护木"
+        },
+        {
+          "name": "Mini-14 30发弹匣",
+          "price": 32163,
+          "type": "枪1-弹匣"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "胸挂优先",
+      "cost": 149718,
+      "value": 188405,
+      "threshold": 187500,
+      "lv": "1",
+      "sourceTime": "2026-11-30T00:26:43.000Z",
+      "items": [
+        {
+          "name": "SMG-45冲锋枪",
+          "price": 42656,
+          "type": "枪械1"
+        },
+        {
+          "name": "SMG45竹鼠短枪管",
+          "price": 39951,
+          "type": "枪械1-枪管"
+        },
+        {
+          "name": "SMG45 40发扩容弹匣",
+          "price": 24750,
+          "type": "枪械1-弹匣"
+        },
+        {
+          "name": "防暴头盔 (破损)",
+          "price": 10334,
+          "type": "头盔"
+        },
+        {
+          "name": "3H战术背包",
+          "price": 13110,
+          "type": "背包"
+        },
+        {
+          "name": "G01战术弹挂",
+          "price": 9817,
+          "type": "胸挂"
+        },
+        {
+          "name": "M1911",
+          "price": 9100,
+          "type": "手枪"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "均衡套装",
+      "cost": 152929,
+      "value": 187706,
+      "threshold": 187500,
+      "lv": "1",
+      "sourceTime": "2026-11-30T00:26:43.000Z",
+      "items": [
+        {
+          "name": "SR-3M紧凑突击步枪",
+          "price": 75693,
+          "type": "枪械1"
+        },
+        {
+          "name": "俄系冲锋枪精密消音器",
+          "price": 42361,
+          "type": "枪械1-枪口"
+        },
+        {
+          "name": "奔尼帽 (几乎全新)",
+          "price": 1843,
+          "type": "头盔"
+        },
+        {
+          "name": "MAP侦察背包",
+          "price": 28638,
+          "type": "背包"
+        },
+        {
+          "name": "HD3战术胸挂",
+          "price": 4394,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "枪械优先",
+      "cost": 443586,
+      "value": 550341,
+      "threshold": 550000,
+      "lv": "2",
+      "sourceTime": "2026-11-30T00:26:47.000Z",
+      "items": [
+        {
+          "name": "Mini-14射手步枪",
+          "price": 39668,
+          "type": "枪1"
+        },
+        {
+          "name": "Mini-14增强枪管",
+          "price": 19228,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 69862,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "Mini-14先进枪身系统",
+          "price": 22185,
+          "type": "枪1-护木"
+        },
+        {
+          "name": "轻语战术消音器",
+          "price": 62473,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "Mini-14 30发弹匣",
+          "price": 32163,
+          "type": "枪1-弹匣"
+        },
+        {
+          "name": "Mini-14射手步枪",
+          "price": 39668,
+          "type": "枪2"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 69862,
+          "type": "枪械2-瞄具"
+        },
+        {
+          "name": "Mini-14先进枪身系统",
+          "price": 22185,
+          "type": "枪械2-护木"
+        },
+        {
+          "name": "轻语战术消音器",
+          "price": 62473,
+          "type": "枪械2-枪口"
+        },
+        {
+          "name": "老式钢盔 (几乎全新)",
+          "price": 1194,
+          "type": "头盔"
+        },
+        {
+          "name": "斜挎包",
+          "price": 2625,
+          "type": "背包"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "均衡套装",
+      "cost": 451242,
+      "value": 550226,
+      "threshold": 550000,
+      "lv": "2",
+      "sourceTime": "2026-11-30T00:26:47.000Z",
+      "items": [
+        {
+          "name": "VSS射手步枪",
+          "price": 48488,
+          "type": "枪1"
+        },
+        {
+          "name": "VSS精英一体枪托",
+          "price": 60405,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 69862,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "VSS 45发弹匣",
+          "price": 67551,
+          "type": "枪1-弹匣"
+        },
+        {
+          "name": "VSS射手步枪",
+          "price": 48488,
+          "type": "枪2"
+        },
+        {
+          "name": "VSS精英一体枪托",
+          "price": 60405,
+          "type": "枪械2-枪托"
+        },
+        {
+          "name": "DAS 防弹头盔",
+          "price": 32466,
+          "type": "头盔"
+        },
+        {
+          "name": "制式防弹背心",
+          "price": 31339,
+          "type": "护甲"
+        },
+        {
+          "name": "MAP侦察背包",
+          "price": 28638,
+          "type": "背包"
+        },
+        {
+          "name": "HK3便携胸挂",
+          "price": 3600,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "胸挂优先",
+      "cost": 461095,
+      "value": 550234,
+      "threshold": 550000,
+      "lv": "2",
+      "sourceTime": "2026-11-30T00:26:47.000Z",
+      "items": [
+        {
+          "name": "SVD狙击步枪",
+          "price": 91800,
+          "type": "枪1"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 69862,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "SVD黑刺超长枪管",
+          "price": 33445,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "共鸣狙击枪消音器",
+          "price": 94830,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "DAS 防弹头盔",
+          "price": 32466,
+          "type": "头盔"
+        },
+        {
+          "name": "轻型防弹衣 (破损)",
+          "price": 2589,
+          "type": "护甲"
+        },
+        {
+          "name": "3H战术背包",
+          "price": 13110,
+          "type": "背包"
+        },
+        {
+          "name": "GIR野战胸挂",
+          "price": 113893,
+          "type": "胸挂"
+        },
+        {
+          "name": "M1911",
+          "price": 9100,
+          "type": "手枪"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "枪械优先",
+      "cost": 476098,
+      "value": 601458,
+      "threshold": 600000,
+      "lv": "3",
+      "sourceTime": "2026-11-30T00:26:48.000Z",
+      "items": [
+        {
+          "name": "PSG-1射手步枪",
+          "price": 78300,
+          "type": "枪1"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 69862,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "影袭托芯枪托",
+          "price": 42718,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "G3加强长枪管组合",
+          "price": 21381,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "共鸣狙击枪消音器",
+          "price": 94830,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "PSG-1射手步枪",
+          "price": 78300,
+          "type": "枪2"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 69862,
+          "type": "枪械2-瞄具"
+        },
+        {
+          "name": "防暴头盔 (破损)",
+          "price": 10334,
           "type": "头盔"
         },
         {
           "name": "摩托马甲 (破损)",
           "price": 1411,
           "type": "护甲"
+        },
+        {
+          "name": "M1911",
+          "price": 9100,
+          "type": "手枪"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "均衡套装",
+      "cost": 480796,
+      "value": 600218,
+      "threshold": 600000,
+      "lv": "3",
+      "sourceTime": "2026-11-30T00:26:48.000Z",
+      "items": [
+        {
+          "name": "PSG-1射手步枪",
+          "price": 78300,
+          "type": "枪1"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 69862,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "影袭托芯枪托",
+          "price": 42718,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "G3加强长枪管组合",
+          "price": 21381,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "共鸣狙击枪消音器",
+          "price": 94830,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "PSG-1射手步枪",
+          "price": 78300,
+          "type": "枪2"
+        },
+        {
+          "name": "老式钢盔 (几乎全新)",
+          "price": 1194,
+          "type": "头盔"
+        },
+        {
+          "name": "武士防弹背心",
+          "price": 87192,
+          "type": "护甲"
+        },
+        {
+          "name": "斜挎包",
+          "price": 2625,
+          "type": "背包"
+        },
+        {
+          "name": "HD3战术胸挂",
+          "price": 4394,
+          "type": "胸挂"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "胸挂优先",
+      "cost": 506999,
+      "value": 600967,
+      "threshold": 600000,
+      "lv": "3",
+      "sourceTime": "2026-11-30T00:26:48.000Z",
+      "items": [
+        {
+          "name": "PSG-1射手步枪",
+          "price": 78300,
+          "type": "枪1"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 69862,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "影袭托芯枪托",
+          "price": 42718,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "G3加强长枪管组合",
+          "price": 21381,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "共鸣狙击枪消音器",
+          "price": 94830,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "DAS 防弹头盔",
+          "price": 32466,
+          "type": "头盔"
+        },
+        {
+          "name": "制式防弹背心",
+          "price": 31339,
+          "type": "护甲"
+        },
+        {
+          "name": "3H战术背包",
+          "price": 13110,
+          "type": "背包"
+        },
+        {
+          "name": "GIR野战胸挂",
+          "price": 113893,
+          "type": "胸挂"
+        },
+        {
+          "name": "M1911",
+          "price": 9100,
+          "type": "手枪"
+        }
+      ],
+      "source": "准星工具站"
+    },
+    {
+      "name": "均衡套装",
+      "cost": 622791,
+      "value": 780983,
+      "threshold": 780000,
+      "lv": "5",
+      "sourceTime": "2026-11-30T00:26:51.000Z",
+      "items": [
+        {
+          "name": "SVD狙击步枪",
+          "price": 91800,
+          "type": "枪1"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 69862,
+          "type": "枪1-瞄具"
+        },
+        {
+          "name": "SVD黑刺超长枪管",
+          "price": 33445,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "共鸣狙击枪消音器",
+          "price": 94830,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "SVD狙击步枪",
+          "price": 91800,
+          "type": "枪2"
+        },
+        {
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 69862,
+          "type": "枪械2-瞄具"
+        },
+        {
+          "name": "SVD黑刺超长枪管",
+          "price": 33445,
+          "type": "枪械2-枪管"
+        },
+        {
+          "name": "防暴头盔",
+          "price": 19987,
+          "type": "头盔"
+        },
+        {
+          "name": "武士防弹背心",
+          "price": 87192,
+          "type": "护甲"
+        },
+        {
+          "name": "MAP侦察背包",
+          "price": 28638,
+          "type": "背包"
         },
         {
           "name": "便携胸包",
@@ -38,61 +655,65 @@
     },
     {
       "name": "枪械优先",
-      "cost": 88754,
-      "value": 112550,
-      "threshold": 112500,
-      "lv": "0",
-      "sourceTime": "2026-11-29T23:59:43.000Z",
+      "cost": 626592,
+      "value": 780282,
+      "threshold": 780000,
+      "lv": "5",
+      "sourceTime": "2026-11-30T00:26:51.000Z",
       "items": [
         {
-          "name": "M870霰弹枪",
-          "price": 5000,
+          "name": "PSG-1射手步枪",
+          "price": 78300,
           "type": "枪1"
         },
         {
-          "name": "棱镜通用二倍光学瞄具",
-          "price": 47518,
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 69862,
           "type": "枪1-瞄具"
         },
         {
-          "name": "霰弹枪涡流收束器",
-          "price": 36236,
+          "name": "影袭托芯枪托",
+          "price": 42718,
+          "type": "枪1-枪托"
+        },
+        {
+          "name": "G3加强长枪管组合",
+          "price": 21381,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "共鸣狙击枪消音器",
+          "price": 94830,
           "type": "枪1-枪口"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "胸挂优先",
-      "cost": 92004,
-      "value": 113062,
-      "threshold": 112500,
-      "lv": "0",
-      "sourceTime": "2026-11-29T23:59:43.000Z",
-      "items": [
-        {
-          "name": "SG552突击步枪",
-          "price": 39059,
-          "type": "枪械1"
         },
         {
-          "name": "SG552骑士重枪管",
-          "price": 20694,
-          "type": "枪械1-枪管"
+          "name": "PSG-1射手步枪",
+          "price": 78300,
+          "type": "枪2"
         },
         {
-          "name": "防暴头盔 (破损)",
-          "price": 10944,
-          "type": "头盔"
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 69862,
+          "type": "枪2-瞄具"
         },
         {
-          "name": "安保防弹衣",
-          "price": 2390,
-          "type": "护甲"
+          "name": "影袭托芯枪托",
+          "price": 42718,
+          "type": "枪2-枪托"
         },
         {
-          "name": "G01战术弹挂",
-          "price": 9817,
+          "name": "G3加强长枪管组合",
+          "price": 21381,
+          "type": "枪2-枪管"
+        },
+        {
+          "name": "共鸣狙击枪消音器",
+          "price": 94830,
+          "type": "枪2-枪口"
+        },
+        {
+          "name": "尼龙挎包",
+          "price": 3310,
           "type": "胸挂"
         },
         {
@@ -104,43 +725,42 @@
       "source": "准星工具站"
     },
     {
-      "name": "枪械优先",
-      "cost": 143215,
-      "value": 188562,
-      "threshold": 187500,
-      "lv": "1",
-      "sourceTime": "2026-11-29T23:59:44.000Z",
+      "name": "胸挂优先",
+      "cost": 644201,
+      "value": 781635,
+      "threshold": 780000,
+      "lv": "5",
+      "sourceTime": "2026-11-30T00:26:51.000Z",
       "items": [
         {
-          "name": "QJB201轻机枪",
-          "price": 75993,
+          "name": "PSG-1射手步枪",
+          "price": 78300,
           "type": "枪1"
         },
         {
-          "name": "HAMR组合瞄准镜",
-          "price": 31748,
+          "name": "灵眼6/12弹道计算狙击镜",
+          "price": 69862,
           "type": "枪1-瞄具"
         },
         {
-          "name": "5.8新式60发弹鼓",
-          "price": 35474,
-          "type": "枪1-弹匣"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "胸挂优先",
-      "cost": 149488,
-      "value": 188088,
-      "threshold": 187500,
-      "lv": "1",
-      "sourceTime": "2026-11-29T23:59:44.000Z",
-      "items": [
+          "name": "影袭托芯枪托",
+          "price": 42718,
+          "type": "枪1-枪托"
+        },
         {
-          "name": "QJB201轻机枪",
-          "price": 75993,
-          "type": "枪械1"
+          "name": "G3加强长枪管组合",
+          "price": 21381,
+          "type": "枪1-枪管"
+        },
+        {
+          "name": "共鸣狙击枪消音器",
+          "price": 94830,
+          "type": "枪1-枪口"
+        },
+        {
+          "name": "PSG-1射手步枪",
+          "price": 78300,
+          "type": "枪2"
         },
         {
           "name": "防暴头盔",
@@ -148,603 +768,18 @@
           "type": "头盔"
         },
         {
-          "name": "简易防刺服 (几乎全新)",
-          "price": 5401,
+          "name": "武士防弹背心",
+          "price": 87192,
           "type": "护甲"
         },
         {
-          "name": "野战徒步背包",
-          "price": 29190,
-          "type": "背包"
-        },
-        {
-          "name": "G01战术弹挂",
-          "price": 9817,
-          "type": "胸挂"
-        },
-        {
-          "name": "M1911",
-          "price": 9100,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "均衡套装",
-      "cost": 150495,
-      "value": 188653,
-      "threshold": 187500,
-      "lv": "1",
-      "sourceTime": "2026-11-29T23:59:44.000Z",
-      "items": [
-        {
-          "name": "S12K霰弹枪",
-          "price": 31915,
-          "type": "枪械1"
-        },
-        {
-          "name": "霰弹枪涡流收束器",
-          "price": 36236,
-          "type": "枪械1-枪口"
-        },
-        {
-          "name": "棱镜通用二倍光学瞄具",
-          "price": 47518,
-          "type": "枪械1-瞄具"
-        },
-        {
-          "name": "运动背包",
-          "price": 3796,
-          "type": "背包"
-        },
-        {
-          "name": "强袭战术背心",
-          "price": 21930,
-          "type": "胸挂"
-        },
-        {
-          "name": "M1911",
-          "price": 9100,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "枪械优先",
-      "cost": 447524,
-      "value": 550204,
-      "threshold": 550000,
-      "lv": "2",
-      "sourceTime": "2026-11-29T23:59:48.000Z",
-      "items": [
-        {
-          "name": "QJB201轻机枪",
-          "price": 75993,
-          "type": "枪1"
-        },
-        {
-          "name": "影袭托芯枪托",
-          "price": 42718,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 64258,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "5.8新式60发弹鼓",
-          "price": 35474,
-          "type": "枪1-弹匣"
-        },
-        {
-          "name": "先进白热成像战斗瞄准镜",
-          "price": 128338,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "QJB201轻机枪",
-          "price": 75993,
-          "type": "枪2"
-        },
-        {
-          "name": "3H战术背包",
-          "price": 13680,
-          "type": "背包"
-        },
-        {
-          "name": "简易挂载包",
-          "price": 1970,
-          "type": "胸挂"
-        },
-        {
-          "name": "M1911",
-          "price": 9100,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "均衡套装",
-      "cost": 460699,
-      "value": 550234,
-      "threshold": 550000,
-      "lv": "2",
-      "sourceTime": "2026-11-29T23:59:48.000Z",
-      "items": [
-        {
-          "name": "S12K霰弹枪",
-          "price": 31915,
-          "type": "枪1"
-        },
-        {
-          "name": "影袭托芯枪托",
-          "price": 42718,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "AK镂空握把",
-          "price": 74929,
-          "type": "枪1-后握把"
-        },
-        {
-          "name": "先进白热成像战斗瞄准镜",
-          "price": 128338,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "S12K防御者短枪管组合",
-          "price": 24996,
-          "type": "枪1-枪管"
-        },
-        {
-          "name": "霰弹枪涡流收束器",
-          "price": 36236,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "S12K霰弹枪",
-          "price": 31915,
-          "type": "枪2"
-        },
-        {
-          "name": "DAS 防弹头盔",
-          "price": 33881,
-          "type": "头盔"
-        },
-        {
-          "name": "简易防刺服 (破损)",
-          "price": 4651,
-          "type": "护甲"
-        },
-        {
-          "name": "野战徒步背包",
-          "price": 29190,
-          "type": "背包"
-        },
-        {
-          "name": "强袭战术背心",
-          "price": 21930,
-          "type": "胸挂"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "胸挂优先",
-      "cost": 489655,
-      "value": 550678,
-      "threshold": 550000,
-      "lv": "2",
-      "sourceTime": "2026-11-29T23:59:48.000Z",
-      "items": [
-        {
-          "name": "野牛冲锋枪",
-          "price": 12104,
-          "type": "枪1"
-        },
-        {
-          "name": "影袭托芯枪托",
-          "price": 42718,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "俄系冲锋枪精密消音器",
-          "price": 42361,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "AK镂空握把",
-          "price": 74929,
-          "type": "枪1-后握把"
-        },
-        {
-          "name": "先进白热成像战斗瞄准镜",
-          "price": 128338,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "DAS 防弹头盔",
-          "price": 33881,
-          "type": "头盔"
-        },
-        {
-          "name": "简易防刺服 (几乎全新)",
-          "price": 5401,
-          "type": "护甲"
-        },
-        {
-          "name": "GA野战背包",
-          "price": 21750,
+          "name": "MAP侦察背包",
+          "price": 28638,
           "type": "背包"
         },
         {
           "name": "GIR野战胸挂",
-          "price": 119073,
-          "type": "胸挂"
-        },
-        {
-          "name": "M1911",
-          "price": 9100,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "枪械优先",
-      "cost": 493253,
-      "value": 600382,
-      "threshold": 600000,
-      "lv": "3",
-      "sourceTime": "2026-11-29T23:59:48.000Z",
-      "items": [
-        {
-          "name": "PKM通用机枪",
-          "price": 82073,
-          "type": "枪1"
-        },
-        {
-          "name": "影袭托芯枪托",
-          "price": 42718,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "AK镂空握把",
-          "price": 74929,
-          "type": "枪1-后握把"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 64258,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "先进白热成像战斗瞄准镜",
-          "price": 128338,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "PKM通用机枪",
-          "price": 82073,
-          "type": "枪2"
-        },
-        {
-          "name": "复古摩托头盔 (破损)",
-          "price": 5254,
-          "type": "头盔"
-        },
-        {
-          "name": "通用战术胸挂",
-          "price": 4510,
-          "type": "胸挂"
-        },
-        {
-          "name": "M1911",
-          "price": 9100,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "均衡套装",
-      "cost": 499568,
-      "value": 600433,
-      "threshold": 600000,
-      "lv": "3",
-      "sourceTime": "2026-11-29T23:59:48.000Z",
-      "items": [
-        {
-          "name": "P90冲锋枪",
-          "price": 54855,
-          "type": "枪1"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 64258,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "P90重攻长枪管",
-          "price": 37343,
-          "type": "枪1-枪管"
-        },
-        {
-          "name": "先进白热成像战斗瞄准镜",
-          "price": 128338,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "P90冲锋枪",
-          "price": 54855,
-          "type": "枪2"
-        },
-        {
-          "name": "P90重攻长枪管",
-          "price": 37343,
-          "type": "枪械2-枪管"
-        },
-        {
-          "name": "复古摩托头盔 (破损)",
-          "price": 5254,
-          "type": "头盔"
-        },
-        {
-          "name": "武士防弹背心",
-          "price": 92642,
-          "type": "护甲"
-        },
-        {
-          "name": "斜挎包",
-          "price": 2750,
-          "type": "背包"
-        },
-        {
-          "name": "强袭战术背心",
-          "price": 21930,
-          "type": "胸挂"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "胸挂优先",
-      "cost": 514504,
-      "value": 600224,
-      "threshold": 600000,
-      "lv": "3",
-      "sourceTime": "2026-11-29T23:59:48.000Z",
-      "items": [
-        {
-          "name": "SVD狙击步枪",
-          "price": 94500,
-          "type": "枪械1"
-        },
-        {
-          "name": "八倍先进热成像狙击镜",
-          "price": 160490,
-          "type": "枪械1-瞄具"
-        },
-        {
-          "name": "SVD黑刺超长枪管",
-          "price": 33445,
-          "type": "枪械1-枪管"
-        },
-        {
-          "name": "复古摩托头盔 (破损)",
-          "price": 5254,
-          "type": "头盔"
-        },
-        {
-          "name": "武士防弹背心",
-          "price": 92642,
-          "type": "护甲"
-        },
-        {
-          "name": "GIR野战胸挂",
-          "price": 119073,
-          "type": "胸挂"
-        },
-        {
-          "name": "M1911",
-          "price": 9100,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "枪械优先",
-      "cost": 644646,
-      "value": 781007,
-      "threshold": 780000,
-      "lv": "5",
-      "sourceTime": "2026-11-29T23:59:51.000Z",
-      "items": [
-        {
-          "name": "S12K霰弹枪",
-          "price": 31915,
-          "type": "枪1"
-        },
-        {
-          "name": "影袭托芯枪托",
-          "price": 42718,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "AK镂空握把",
-          "price": 74929,
-          "type": "枪1-后握把"
-        },
-        {
-          "name": "先进白热成像战斗瞄准镜",
-          "price": 128338,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "S12K防御者短枪管组合",
-          "price": 24996,
-          "type": "枪1-枪管"
-        },
-        {
-          "name": "霰弹枪涡流收束器",
-          "price": 36236,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "S12K霰弹枪",
-          "price": 31915,
-          "type": "枪2"
-        },
-        {
-          "name": "AK镂空握把",
-          "price": 74929,
-          "type": "枪械2-后握把"
-        },
-        {
-          "name": "先进白热成像战斗瞄准镜",
-          "price": 128338,
-          "type": "枪械2-瞄具"
-        },
-        {
-          "name": "霰弹枪涡流收束器",
-          "price": 36236,
-          "type": "枪械2-枪口"
-        },
-        {
-          "name": "S12K防御者短枪管组合",
-          "price": 24996,
-          "type": "枪械2-枪管"
-        },
-        {
-          "name": "M1911",
-          "price": 9100,
-          "type": "手枪"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "均衡套装",
-      "cost": 650826,
-      "value": 780957,
-      "threshold": 780000,
-      "lv": "5",
-      "sourceTime": "2026-11-29T23:59:51.000Z",
-      "items": [
-        {
-          "name": "PKM通用机枪",
-          "price": 82073,
-          "type": "枪1"
-        },
-        {
-          "name": "影袭托芯枪托",
-          "price": 42718,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "AK镂空握把",
-          "price": 74929,
-          "type": "枪1-后握把"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 64258,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "先进白热成像战斗瞄准镜",
-          "price": 128338,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "PKM通用机枪",
-          "price": 82073,
-          "type": "枪2"
-        },
-        {
-          "name": "老式钢盔 (破损)",
-          "price": 1147,
-          "type": "头盔"
-        },
-        {
-          "name": "突击手防弹背心",
-          "price": 124170,
-          "type": "护甲"
-        },
-        {
-          "name": "野战徒步背包",
-          "price": 29190,
-          "type": "背包"
-        },
-        {
-          "name": "强袭战术背心",
-          "price": 21930,
-          "type": "胸挂"
-        }
-      ],
-      "source": "准星工具站"
-    },
-    {
-      "name": "胸挂优先",
-      "cost": 663397,
-      "value": 780542,
-      "threshold": 780000,
-      "lv": "5",
-      "sourceTime": "2026-11-29T23:59:51.000Z",
-      "items": [
-        {
-          "name": "QJB201轻机枪",
-          "price": 75993,
-          "type": "枪1"
-        },
-        {
-          "name": "影袭托芯枪托",
-          "price": 42718,
-          "type": "枪1-枪托"
-        },
-        {
-          "name": "轻语战术消音器",
-          "price": 64258,
-          "type": "枪1-枪口"
-        },
-        {
-          "name": "5.8新式60发弹鼓",
-          "price": 35474,
-          "type": "枪1-弹匣"
-        },
-        {
-          "name": "先进白热成像战斗瞄准镜",
-          "price": 128338,
-          "type": "枪1-瞄具"
-        },
-        {
-          "name": "QJB201轻机枪",
-          "price": 75993,
-          "type": "枪2"
-        },
-        {
-          "name": "DRO 战术头盔 (几乎全新)",
-          "price": 6128,
-          "type": "头盔"
-        },
-        {
-          "name": "武士防弹背心",
-          "price": 92642,
-          "type": "护甲"
-        },
-        {
-          "name": "3H战术背包",
-          "price": 13680,
-          "type": "背包"
-        },
-        {
-          "name": "GIR野战胸挂",
-          "price": 119073,
+          "price": 113893,
           "type": "胸挂"
         },
         {
@@ -760,8 +795,8 @@
     {
       "name": "HVK旋风强化导气",
       "station": "技术中心",
-      "profit": 74790,
-      "hourly": 16620,
+      "profit": 70411,
+      "hourly": 15646,
       "hours": 4.5,
       "level": null,
       "sourceTime": null,
@@ -770,8 +805,8 @@
     {
       "name": "XCOG突击3.5倍瞄准镜",
       "station": "技术中心",
-      "profit": 22350,
-      "hourly": 3725,
+      "profit": 22241,
+      "hourly": 3706,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -780,8 +815,8 @@
     {
       "name": "OLIGHT WARRIOR 3S战术手电",
       "station": "技术中心",
-      "profit": 15175,
-      "hourly": 3372,
+      "profit": 14882,
+      "hourly": 3307,
       "hours": 4.5,
       "level": null,
       "sourceTime": null,
@@ -790,8 +825,8 @@
     {
       "name": "视点3倍瞄准镜",
       "station": "技术中心",
-      "profit": 17732,
-      "hourly": 2955,
+      "profit": 18199,
+      "hourly": 3033,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -800,8 +835,8 @@
     {
       "name": "复合弓",
       "station": "技术中心",
-      "profit": 34186,
-      "hourly": 2848,
+      "profit": 35209,
+      "hourly": 2934,
       "hours": 12,
       "level": null,
       "sourceTime": null,
@@ -810,9 +845,19 @@
     {
       "name": "轻语战术消音器",
       "station": "技术中心",
-      "profit": 18210,
-      "hourly": 2601,
+      "profit": 18084,
+      "hourly": 2583,
       "hours": 7,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "多用途战术增高架",
+      "station": "技术中心",
+      "profit": 14864,
+      "hourly": 2477,
+      "hours": 6,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -820,8 +865,8 @@
     {
       "name": "SVD狙击步枪",
       "station": "技术中心",
-      "profit": 38879,
-      "hourly": 2429,
+      "profit": 38766,
+      "hourly": 2422,
       "hours": 16,
       "level": null,
       "sourceTime": null,
@@ -830,8 +875,8 @@
     {
       "name": "骨架狙击枪托",
       "station": "技术中心",
-      "profit": 13584,
-      "hourly": 2264,
+      "profit": 14190,
+      "hourly": 2365,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -840,19 +885,9 @@
     {
       "name": "PSG-1射手步枪",
       "station": "技术中心",
-      "profit": 32518,
-      "hourly": 2032,
+      "profit": 33831,
+      "hourly": 2114,
       "hours": 16,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "多用途战术增高架",
-      "station": "技术中心",
-      "profit": 12145,
-      "hourly": 2024,
-      "hours": 6,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -860,8 +895,8 @@
     {
       "name": "AUG突击步枪",
       "station": "技术中心",
-      "profit": 45981,
-      "hourly": 1915,
+      "profit": 46648,
+      "hourly": 1943,
       "hours": 24,
       "level": null,
       "sourceTime": null,
@@ -870,8 +905,8 @@
     {
       "name": "AN94突击步枪",
       "station": "技术中心",
-      "profit": 44687,
-      "hourly": 1861,
+      "profit": 44564,
+      "hourly": 1856,
       "hours": 24,
       "level": null,
       "sourceTime": null,
@@ -880,58 +915,8 @@
     {
       "name": "全景红点瞄准镜",
       "station": "技术中心",
-      "profit": 10420,
-      "hourly": 1736,
-      "hours": 6,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "棱镜通用二倍光学瞄具",
-      "station": "技术中心",
-      "profit": 10184,
-      "hourly": 1697,
-      "hours": 6,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "M700狙击步枪",
-      "station": "技术中心",
-      "profit": 39034,
-      "hourly": 1626,
-      "hours": 24,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "M4A1突击步枪",
-      "station": "技术中心",
-      "profit": 38034,
-      "hourly": 1584,
-      "hours": 24,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "闪电导轨枪托",
-      "station": "技术中心",
-      "profit": 9476,
-      "hourly": 1579,
-      "hours": 6,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "3/7可调倍率狙击镜",
-      "station": "技术中心",
-      "profit": 9174,
-      "hourly": 1529,
+      "profit": 11031,
+      "hourly": 1838,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -940,8 +925,58 @@
     {
       "name": "微型瞄具增高架",
       "station": "技术中心",
-      "profit": 9003,
-      "hourly": 1500,
+      "profit": 10286,
+      "hourly": 1714,
+      "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "棱镜通用二倍光学瞄具",
+      "station": "技术中心",
+      "profit": 10099,
+      "hourly": 1683,
+      "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "3/7可调倍率狙击镜",
+      "station": "技术中心",
+      "profit": 10062,
+      "hourly": 1677,
+      "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "M700狙击步枪",
+      "station": "技术中心",
+      "profit": 38803,
+      "hourly": 1616,
+      "hours": 24,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "M4A1突击步枪",
+      "station": "技术中心",
+      "profit": 38182,
+      "hourly": 1590,
+      "hours": 24,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "闪电导轨枪托",
+      "station": "技术中心",
+      "profit": 9478,
+      "hourly": 1579,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -950,8 +985,8 @@
     {
       "name": "RM277突击步枪",
       "station": "技术中心",
-      "profit": 35443,
-      "hourly": 1476,
+      "profit": 35399,
+      "hourly": 1474,
       "hours": 24,
       "level": null,
       "sourceTime": null,
@@ -960,8 +995,8 @@
     {
       "name": "MCX LT突击步枪",
       "station": "技术中心",
-      "profit": 34362,
-      "hourly": 1431,
+      "profit": 34570,
+      "hourly": 1440,
       "hours": 24,
       "level": null,
       "sourceTime": null,
@@ -970,19 +1005,9 @@
     {
       "name": "QJB201轻机枪",
       "station": "技术中心",
-      "profit": 27213,
-      "hourly": 1360,
+      "profit": 26273,
+      "hourly": 1313,
       "hours": 20,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "腾龙突击步枪",
-      "station": "技术中心",
-      "profit": 31232,
-      "hourly": 1301,
-      "hours": 24,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -990,69 +1015,9 @@
     {
       "name": "SCARH战斗步枪",
       "station": "技术中心",
-      "profit": 38854,
-      "hourly": 1295,
+      "profit": 38742,
+      "hourly": 1291,
       "hours": 30,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "DBAL-X2紫色激光镭指",
-      "station": "技术中心",
-      "profit": 5710,
-      "hourly": 1268,
-      "hours": 4.5,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "SKS射手步枪",
-      "station": "技术中心",
-      "profit": 33626,
-      "hourly": 1050,
-      "hours": 32,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "Osight微型瞄准镜",
-      "station": "技术中心",
-      "profit": 6279,
-      "hourly": 1046,
-      "hours": 6,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "灵眼3/7测距狙击瞄准镜",
-      "station": "技术中心",
-      "profit": 5690,
-      "hourly": 948,
-      "hours": 6,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "M7实用消音器",
-      "station": "技术中心",
-      "profit": 6467,
-      "hourly": 923,
-      "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "QCQ171冲锋枪",
-      "station": "技术中心",
-      "profit": 44257,
-      "hourly": 922,
-      "hours": 48,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1060,9 +1025,79 @@
     {
       "name": "LA-3C绿色激光镭指",
       "station": "技术中心",
-      "profit": 4085,
-      "hourly": 907,
+      "profit": 5761,
+      "hourly": 1280,
       "hours": 4.5,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "腾龙突击步枪",
+      "station": "技术中心",
+      "profit": 28302,
+      "hourly": 1179,
+      "hours": 24,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "DBAL-X2紫色激光镭指",
+      "station": "技术中心",
+      "profit": 5125,
+      "hourly": 1138,
+      "hours": 4.5,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "Osight微型瞄准镜",
+      "station": "技术中心",
+      "profit": 6439,
+      "hourly": 1073,
+      "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "SKS射手步枪",
+      "station": "技术中心",
+      "profit": 33560,
+      "hourly": 1048,
+      "hours": 32,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "M7实用消音器",
+      "station": "技术中心",
+      "profit": 7165,
+      "hourly": 1023,
+      "hours": 7,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "灵眼3/7测距狙击瞄准镜",
+      "station": "技术中心",
+      "profit": 6143,
+      "hourly": 1023,
+      "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "QCQ171冲锋枪",
+      "station": "技术中心",
+      "profit": 44182,
+      "hourly": 920,
+      "hours": 48,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1070,48 +1105,8 @@
     {
       "name": "俄式准直二倍瞄准镜",
       "station": "技术中心",
-      "profit": 4959,
-      "hourly": 826,
-      "hours": 6,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "AK-12突击步枪",
-      "station": "技术中心",
-      "profit": 17673,
-      "hourly": 736,
-      "hours": 24,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "PKM通用机枪",
-      "station": "技术中心",
-      "profit": 14563,
-      "hourly": 728,
-      "hours": 20,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "MK4冲锋枪",
-      "station": "技术中心",
-      "profit": 27487,
-      "hourly": 572,
-      "hours": 48,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "侧置全景红点瞄准镜",
-      "station": "技术中心",
-      "profit": 3315,
-      "hourly": 552,
+      "profit": 5036,
+      "hourly": 839,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -1120,39 +1115,19 @@
     {
       "name": "X25U斜侧战斗握把",
       "station": "技术中心",
-      "profit": 2163,
-      "hourly": 540,
+      "profit": 2845,
+      "hourly": 711,
       "hours": 4,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
     },
     {
-      "name": "AKM突击步枪",
+      "name": "PKM通用机枪",
       "station": "技术中心",
-      "profit": 12549,
-      "hourly": 522,
-      "hours": 24,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "影袭导轨枪托",
-      "station": "技术中心",
-      "profit": 2896,
-      "hourly": 482,
-      "hours": 6,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "FS-12霰弹枪",
-      "station": "技术中心",
-      "profit": 11580,
-      "hourly": 482,
-      "hours": 24,
+      "profit": 14041,
+      "hourly": 702,
+      "hours": 20,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1160,8 +1135,68 @@
     {
       "name": "ACOG精准六倍镜",
       "station": "技术中心",
-      "profit": 2438,
-      "hourly": 406,
+      "profit": 4102,
+      "hourly": 683,
+      "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "AK-12突击步枪",
+      "station": "技术中心",
+      "profit": 15288,
+      "hourly": 637,
+      "hours": 24,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "MK4冲锋枪",
+      "station": "技术中心",
+      "profit": 27782,
+      "hourly": 578,
+      "hours": 48,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "AKM突击步枪",
+      "station": "技术中心",
+      "profit": 13518,
+      "hourly": 563,
+      "hours": 24,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "FS-12霰弹枪",
+      "station": "技术中心",
+      "profit": 13150,
+      "hourly": 547,
+      "hours": 24,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "侧置全景红点瞄准镜",
+      "station": "技术中心",
+      "profit": 3263,
+      "hourly": 543,
+      "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "影袭导轨枪托",
+      "station": "技术中心",
+      "profit": 2700,
+      "hourly": 450,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -1170,8 +1205,8 @@
     {
       "name": "SR-3M紧凑突击步枪",
       "station": "技术中心",
-      "profit": 18973,
-      "hourly": 395,
+      "profit": 18684,
+      "hourly": 389,
       "hours": 48,
       "level": null,
       "sourceTime": null,
@@ -1180,8 +1215,18 @@
     {
       "name": "死寂消音器",
       "station": "技术中心",
-      "profit": 2270,
-      "hourly": 324,
+      "profit": 2231,
+      "hourly": 318,
+      "hours": 7,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "先进多口径消音器",
+      "station": "技术中心",
+      "profit": 1995,
+      "hourly": 285,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -1190,19 +1235,9 @@
     {
       "name": "沙暴垂直补偿器",
       "station": "技术中心",
-      "profit": 2239,
-      "hourly": 319,
+      "profit": 1925,
+      "hourly": 275,
       "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "影袭托芯枪托",
-      "station": "技术中心",
-      "profit": 1875,
-      "hourly": 312,
-      "hours": 6,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1210,19 +1245,9 @@
     {
       "name": "M157火控光学系统",
       "station": "技术中心",
-      "profit": 1770,
-      "hourly": 295,
+      "profit": 1648,
+      "hourly": 274,
       "hours": 6,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "先进多口径消音器",
-      "station": "技术中心",
-      "profit": 2004,
-      "hourly": 286,
-      "hours": 7,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1230,38 +1255,18 @@
     {
       "name": "平衡握把底座",
       "station": "技术中心",
-      "profit": 2151,
-      "hourly": 268,
+      "profit": 2115,
+      "hourly": 264,
       "hours": 8,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
     },
     {
-      "name": "侧置Osight微型瞄准镜",
+      "name": "影袭托芯枪托",
       "station": "技术中心",
-      "profit": 1439,
-      "hourly": 239,
-      "hours": 6,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "堡垒水平补偿器",
-      "station": "技术中心",
-      "profit": 1489,
-      "hourly": 212,
-      "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "UR特种战术枪托",
-      "station": "技术中心",
-      "profit": 1170,
-      "hourly": 195,
+      "profit": 1165,
+      "hourly": 194,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -1278,10 +1283,20 @@
       "source": "准星工具站"
     },
     {
+      "name": "侧置Osight微型瞄准镜",
+      "station": "技术中心",
+      "profit": 1001,
+      "hourly": 166,
+      "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
       "name": "微型红点瞄准镜",
       "station": "技术中心",
-      "profit": 989,
-      "hourly": 164,
+      "profit": 972,
+      "hourly": 162,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -1290,8 +1305,8 @@
     {
       "name": "XRO快速反应瞄准镜",
       "station": "技术中心",
-      "profit": 964,
-      "hourly": 160,
+      "profit": 972,
+      "hourly": 162,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -1300,8 +1315,8 @@
     {
       "name": "Cobra准直式瞄准镜",
       "station": "技术中心",
-      "profit": 892,
-      "hourly": 148,
+      "profit": 898,
+      "hourly": 149,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -1310,9 +1325,29 @@
     {
       "name": "M14射手步枪",
       "station": "技术中心",
-      "profit": 3757,
-      "hourly": 125,
+      "profit": 3507,
+      "hourly": 116,
       "hours": 30,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "堡垒水平补偿器",
+      "station": "技术中心",
+      "profit": 715,
+      "hourly": 102,
+      "hours": 7,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "UR特种战术枪托",
+      "station": "技术中心",
+      "profit": 530,
+      "hourly": 88,
+      "hours": 6,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1320,8 +1355,8 @@
     {
       "name": "侵袭后握把",
       "station": "技术中心",
-      "profit": -25,
-      "hourly": -3,
+      "profit": -54,
+      "hourly": -6,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -1330,8 +1365,8 @@
     {
       "name": "P90冲锋枪",
       "station": "技术中心",
-      "profit": -4265,
-      "hourly": -88,
+      "profit": -1607,
+      "hourly": -33,
       "hours": 48,
       "level": null,
       "sourceTime": null,
@@ -1340,8 +1375,8 @@
     {
       "name": "RK3后握把",
       "station": "技术中心",
-      "profit": -753,
-      "hourly": -94,
+      "profit": -792,
+      "hourly": -99,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -1360,8 +1395,8 @@
     {
       "name": "416稳固枪托",
       "station": "技术中心",
-      "profit": -933,
-      "hourly": -155,
+      "profit": -942,
+      "hourly": -157,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -1370,19 +1405,9 @@
     {
       "name": "枢机稳固枪托",
       "station": "技术中心",
-      "profit": -1206,
-      "hourly": -201,
+      "profit": -1235,
+      "hourly": -205,
       "hours": 6,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "PEQ-2红色激光镭指",
-      "station": "技术中心",
-      "profit": -965,
-      "hourly": -214,
-      "hours": 4.5,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1390,18 +1415,18 @@
     {
       "name": "幻影垂直握把",
       "station": "技术中心",
-      "profit": -867,
-      "hourly": -216,
+      "profit": -951,
+      "hourly": -237,
       "hours": 4,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
     },
     {
-      "name": "PERST-7蓝色激光镭指",
+      "name": "PEQ-2红色激光镭指",
       "station": "技术中心",
-      "profit": -1202,
-      "hourly": -267,
+      "profit": -1139,
+      "hourly": -253,
       "hours": 4.5,
       "level": null,
       "sourceTime": null,
@@ -1410,18 +1435,28 @@
     {
       "name": "斜角阻手器",
       "station": "技术中心",
-      "profit": -1164,
-      "hourly": -291,
+      "profit": -1181,
+      "hourly": -295,
       "hours": 4,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
     },
     {
-      "name": "K1精英斜角握把",
+      "name": "PERST-7蓝色激光镭指",
       "station": "技术中心",
-      "profit": -1315,
-      "hourly": -328,
+      "profit": -1410,
+      "hourly": -313,
+      "hours": 4.5,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "战术垂直握把",
+      "station": "技术中心",
+      "profit": -1402,
+      "hourly": -350,
       "hours": 4,
       "level": null,
       "sourceTime": null,
@@ -1430,28 +1465,8 @@
     {
       "name": "竞赛阻手器",
       "station": "技术中心",
-      "profit": -1340,
-      "hourly": -335,
-      "hours": 4,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "战术垂直握把",
-      "station": "技术中心",
-      "profit": -1358,
-      "hourly": -339,
-      "hours": 4,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "CR棱镜阻手器",
-      "station": "技术中心",
-      "profit": -1681,
-      "hourly": -420,
+      "profit": -1440,
+      "hourly": -360,
       "hours": 4,
       "level": null,
       "sourceTime": null,
@@ -1460,9 +1475,29 @@
     {
       "name": "LPVO多倍率战斗瞄具",
       "station": "技术中心",
-      "profit": -2603,
-      "hourly": -433,
+      "profit": -2189,
+      "hourly": -364,
       "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "K1精英斜角握把",
+      "station": "技术中心",
+      "profit": -1500,
+      "hourly": -375,
+      "hours": 4,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "CR棱镜阻手器",
+      "station": "技术中心",
+      "profit": -1685,
+      "hourly": -421,
+      "hours": 4,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1470,8 +1505,18 @@
     {
       "name": "RK-0前握把",
       "station": "技术中心",
-      "profit": -1797,
-      "hourly": -449,
+      "profit": -1824,
+      "hourly": -456,
+      "hours": 4,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "相位战斗前握把",
+      "station": "技术中心",
+      "profit": -2343,
+      "hourly": -585,
       "hours": 4,
       "level": null,
       "sourceTime": null,
@@ -1480,19 +1525,9 @@
     {
       "name": "战术三角握把",
       "station": "技术中心",
-      "profit": -2573,
-      "hourly": -643,
+      "profit": -2564,
+      "hourly": -641,
       "hours": 4,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "稳固握把底座",
-      "station": "技术中心",
-      "profit": -5589,
-      "hourly": -698,
-      "hours": 8,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1500,7 +1535,7 @@
     {
       "name": "okp-7反射瞄准镜",
       "station": "技术中心",
-      "profit": -4255,
+      "profit": -4259,
       "hourly": -709,
       "hours": 6,
       "level": null,
@@ -1508,11 +1543,31 @@
       "source": "准星工具站"
     },
     {
+      "name": "稳固握把底座",
+      "station": "技术中心",
+      "profit": -5727,
+      "hourly": -715,
+      "hours": 8,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
       "name": "侵掠核心枪托",
       "station": "技术中心",
-      "profit": -4327,
-      "hourly": -721,
+      "profit": -4796,
+      "hourly": -799,
       "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "共振人体工程握把",
+      "station": "技术中心",
+      "profit": -3483,
+      "hourly": -870,
+      "hours": 4,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1520,48 +1575,8 @@
     {
       "name": "MRGS镂空枪托",
       "station": "技术中心",
-      "profit": -4367,
-      "hourly": -727,
-      "hours": 6,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "相位战斗前握把",
-      "station": "技术中心",
-      "profit": -2956,
-      "hourly": -739,
-      "hours": 4,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "炽火抑制器",
-      "station": "技术中心",
-      "profit": -5853,
-      "hourly": -836,
-      "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "侧置战斗红点瞄准镜",
-      "station": "技术中心",
-      "profit": -5261,
-      "hourly": -876,
-      "hours": 6,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "侦察1.5/5可调瞄准镜",
-      "station": "技术中心",
-      "profit": -5417,
-      "hourly": -902,
+      "profit": -5230,
+      "hourly": -871,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -1570,9 +1585,39 @@
     {
       "name": "侧置XRO快速反应瞄准镜",
       "station": "技术中心",
-      "profit": -5450,
-      "hourly": -908,
+      "profit": -5303,
+      "hourly": -883,
       "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "侧置战斗红点瞄准镜",
+      "station": "技术中心",
+      "profit": -5303,
+      "hourly": -883,
+      "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "侦察1.5/5可调瞄准镜",
+      "station": "技术中心",
+      "profit": -5380,
+      "hourly": -896,
+      "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "炽火抑制器",
+      "station": "技术中心",
+      "profit": -6435,
+      "hourly": -919,
+      "hours": 7,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1580,8 +1625,8 @@
     {
       "name": "侧置微型红点瞄准镜",
       "station": "技术中心",
-      "profit": -5810,
-      "hourly": -968,
+      "profit": -5783,
+      "hourly": -963,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -1590,28 +1635,8 @@
     {
       "name": "共振二代前握把",
       "station": "技术中心",
-      "profit": -3906,
-      "hourly": -976,
-      "hours": 4,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "钛金竞赛制退器",
-      "station": "技术中心",
-      "profit": -7851,
-      "hourly": -1121,
-      "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "共振人体工程握把",
-      "station": "技术中心",
-      "profit": -4493,
-      "hourly": -1123,
+      "profit": -4011,
+      "hourly": -1002,
       "hours": 4,
       "level": null,
       "sourceTime": null,
@@ -1620,19 +1645,19 @@
     {
       "name": "M249轻机枪",
       "station": "技术中心",
-      "profit": -22969,
-      "hourly": -1148,
+      "profit": -22935,
+      "hourly": -1146,
       "hours": 20,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
     },
     {
-      "name": "密令斜角握把",
+      "name": "钛金竞赛制退器",
       "station": "技术中心",
-      "profit": -5593,
-      "hourly": -1398,
-      "hours": 4,
+      "profit": -8952,
+      "hourly": -1278,
+      "hours": 7,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1640,9 +1665,19 @@
     {
       "name": "蜂网遮光罩",
       "station": "技术中心",
-      "profit": -6756,
-      "hourly": -1501,
+      "profit": -6927,
+      "hourly": -1539,
       "hours": 4.5,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "密令斜角握把",
+      "station": "技术中心",
+      "profit": -6203,
+      "hourly": -1550,
+      "hours": 4,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1650,18 +1685,8 @@
     {
       "name": "薪火螺旋消焰器",
       "station": "技术中心",
-      "profit": -11909,
-      "hourly": -1701,
-      "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "海神消焰器",
-      "station": "技术中心",
-      "profit": -12991,
-      "hourly": -1855,
+      "profit": -12675,
+      "hourly": -1810,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -1670,9 +1695,19 @@
     {
       "name": "HAMR组合瞄准镜",
       "station": "技术中心",
-      "profit": -12571,
-      "hourly": -2095,
+      "profit": -11150,
+      "hourly": -1858,
       "hours": 6,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "海神消焰器",
+      "station": "技术中心",
+      "profit": -13766,
+      "hourly": -1966,
+      "hours": 7,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1680,8 +1715,8 @@
     {
       "name": "1p-29俄制3倍瞄准镜",
       "station": "技术中心",
-      "profit": -12791,
-      "hourly": -2131,
+      "profit": -13113,
+      "hourly": -2185,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -1690,8 +1725,8 @@
     {
       "name": "光学狙击8倍瞄准镜",
       "station": "技术中心",
-      "profit": -19856,
-      "hourly": -3309,
+      "profit": -20278,
+      "hourly": -3379,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -1700,8 +1735,8 @@
     {
       "name": "6/12神射手变倍狙击镜",
       "station": "技术中心",
-      "profit": -26165,
-      "hourly": -4360,
+      "profit": -27654,
+      "hourly": -4609,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -1710,8 +1745,8 @@
     {
       "name": "黎明三角手电握把",
       "station": "技术中心",
-      "profit": -22373,
-      "hourly": -5593,
+      "profit": -22006,
+      "hourly": -5501,
       "hours": 4,
       "level": null,
       "sourceTime": null,
@@ -1720,8 +1755,8 @@
     {
       "name": "先进热融合全息瞄准镜",
       "station": "技术中心",
-      "profit": -39241,
-      "hourly": -6540,
+      "profit": -38620,
+      "hourly": -6436,
       "hours": 6,
       "level": null,
       "sourceTime": null,
@@ -1730,8 +1765,8 @@
     {
       "name": "破晓垂直手电握把",
       "station": "技术中心",
-      "profit": -29958,
-      "hourly": -7489,
+      "profit": -28797,
+      "hourly": -7199,
       "hours": 4,
       "level": null,
       "sourceTime": null,
@@ -1740,8 +1775,8 @@
     {
       "name": "OLIGHT Baldr Pro R多功能手电",
       "station": "技术中心",
-      "profit": -35508,
-      "hourly": -7890,
+      "profit": -33382,
+      "hourly": -7418,
       "hours": 4.5,
       "level": null,
       "sourceTime": null,
@@ -1750,8 +1785,8 @@
     {
       "name": "伸缩脚架握把",
       "station": "技术中心",
-      "profit": -31601,
-      "hourly": -7900,
+      "profit": -31720,
+      "hourly": -7930,
       "hours": 4,
       "level": null,
       "sourceTime": null,
@@ -1760,8 +1795,8 @@
     {
       "name": "OLIGHT Odin S战术手电",
       "station": "技术中心",
-      "profit": -37073,
-      "hourly": -8238,
+      "profit": -37761,
+      "hourly": -8391,
       "hours": 4.5,
       "level": null,
       "sourceTime": null,
@@ -1770,8 +1805,8 @@
     {
       "name": "耀斑战术手电",
       "station": "技术中心",
-      "profit": -58172,
-      "hourly": -12927,
+      "profit": -58867,
+      "hourly": -13081,
       "hours": 4.5,
       "level": null,
       "sourceTime": null,
@@ -1780,19 +1815,9 @@
     {
       "name": "先进白热成像战斗瞄准镜",
       "station": "技术中心",
-      "profit": -85634,
-      "hourly": -14272,
+      "profit": -85272,
+      "hourly": -14212,
       "hours": 6,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": ".300BLK",
-      "station": "工作台",
-      "profit": 278765,
-      "hourly": 34845,
-      "hours": 8,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -1800,8 +1825,8 @@
     {
       "name": ".45 ACP Super​",
       "station": "工作台",
-      "profit": 277373,
-      "hourly": 34671,
+      "profit": 278864,
+      "hourly": 34858,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -1810,18 +1835,18 @@
     {
       "name": "7.62x39mm AP",
       "station": "工作台",
-      "profit": 277143,
-      "hourly": 34642,
+      "profit": 278172,
+      "hourly": 34771,
       "hours": 8,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
     },
     {
-      "name": "5.8x42mm DVC12",
+      "name": ".300BLK",
       "station": "工作台",
-      "profit": 276963,
-      "hourly": 34620,
+      "profit": 278119,
+      "hourly": 34764,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -1830,18 +1855,18 @@
     {
       "name": "4.6x30mm AP SX",
       "station": "工作台",
-      "profit": 276909,
-      "hourly": 34613,
+      "profit": 276268,
+      "hourly": 34533,
       "hours": 8,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
     },
     {
-      "name": "5.7x28mm SS190",
+      "name": "5.8x42mm DVC12",
       "station": "工作台",
-      "profit": 269247,
-      "hourly": 33655,
+      "profit": 272582,
+      "hourly": 34072,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -1850,8 +1875,18 @@
     {
       "name": ".300 BLK TTV",
       "station": "工作台",
-      "profit": 267340,
-      "hourly": 33417,
+      "profit": 262148,
+      "hourly": 32768,
+      "hours": 8,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "5.7x28mm SS190",
+      "station": "工作台",
+      "profit": 261535,
+      "hourly": 32691,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -1860,8 +1895,8 @@
     {
       "name": "7.62x51mm M62",
       "station": "工作台",
-      "profit": 259714,
-      "hourly": 32464,
+      "profit": 257927,
+      "hourly": 32240,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -1870,8 +1905,8 @@
     {
       "name": "5.45x39mm BS",
       "station": "工作台",
-      "profit": 255552,
-      "hourly": 31944,
+      "profit": 254759,
+      "hourly": 31844,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -1880,18 +1915,8 @@
     {
       "name": "9x39mm BP",
       "station": "工作台",
-      "profit": 248940,
-      "hourly": 31117,
-      "hours": 8,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "7.62 x 51mm LS",
-      "station": "工作台",
-      "profit": 232123,
-      "hourly": 29015,
+      "profit": 247477,
+      "hourly": 30934,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -1900,48 +1925,18 @@
     {
       "name": "5.45x39mm BT",
       "station": "工作台",
-      "profit": 196492,
-      "hourly": 28070,
+      "profit": 199733,
+      "hourly": 28533,
       "hours": 7,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
     },
     {
-      "name": "12.7x55mm PD12双头弹",
+      "name": "7.62 x 51mm LS",
       "station": "工作台",
-      "profit": 187484,
-      "hourly": 26783,
-      "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "碳纤维穿甲箭矢",
-      "station": "工作台",
-      "profit": 212878,
-      "hourly": 26609,
-      "hours": 8,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "5.7 x 28mm HT+",
-      "station": "工作台",
-      "profit": 186071,
-      "hourly": 26581,
-      "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "5.56x45mm M995",
-      "station": "工作台",
-      "profit": 210110,
-      "hourly": 26263,
+      "profit": 227109,
+      "hourly": 28388,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -1950,8 +1945,48 @@
     {
       "name": "5.56x45mm CINDER",
       "station": "工作台",
-      "profit": 183370,
-      "hourly": 26195,
+      "profit": 192588,
+      "hourly": 27512,
+      "hours": 7,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "5.7 x 28mm HT+",
+      "station": "工作台",
+      "profit": 191923,
+      "hourly": 27417,
+      "hours": 7,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "碳纤维穿甲箭矢",
+      "station": "工作台",
+      "profit": 209987,
+      "hourly": 26248,
+      "hours": 8,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "5.56x45mm M995",
+      "station": "工作台",
+      "profit": 208041,
+      "hourly": 26005,
+      "hours": 8,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "12.7x55mm PD12双头弹",
+      "station": "工作台",
+      "profit": 179712,
+      "hourly": 25673,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -1960,38 +1995,8 @@
     {
       "name": ".45 ACP AP",
       "station": "工作台",
-      "profit": 178297,
-      "hourly": 25471,
-      "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "5.45x39mm SPALL",
-      "station": "工作台",
-      "profit": 174370,
-      "hourly": 24910,
-      "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": ".300 BLK TIV",
-      "station": "工作台",
-      "profit": 174172,
-      "hourly": 24881,
-      "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "5.8x42mm DBP10",
-      "station": "工作台",
-      "profit": 172584,
-      "hourly": 24654,
+      "profit": 175736,
+      "hourly": 25105,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -2000,8 +2005,8 @@
     {
       "name": "6.8x51mm Hybrid",
       "station": "工作台",
-      "profit": 196492,
-      "hourly": 24561,
+      "profit": 199480,
+      "hourly": 24935,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2010,8 +2015,38 @@
     {
       "name": "5.7x28mm SS193",
       "station": "工作台",
-      "profit": 171752,
-      "hourly": 24536,
+      "profit": 173897,
+      "hourly": 24842,
+      "hours": 7,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "5.45x39mm SPALL",
+      "station": "工作台",
+      "profit": 173351,
+      "hourly": 24764,
+      "hours": 7,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": ".300 BLK TIV",
+      "station": "工作台",
+      "profit": 171520,
+      "hourly": 24502,
+      "hours": 7,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "5.8x42mm DBP10",
+      "station": "工作台",
+      "profit": 169774,
+      "hourly": 24253,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -2020,8 +2055,8 @@
     {
       "name": "12 Gauge 龙息弹",
       "station": "工作台",
-      "profit": 161782,
-      "hourly": 23111,
+      "profit": 166616,
+      "hourly": 23802,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -2030,8 +2065,8 @@
     {
       "name": "9x39mm SP6",
       "station": "工作台",
-      "profit": 155310,
-      "hourly": 22187,
+      "profit": 153348,
+      "hourly": 21906,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -2040,18 +2075,8 @@
     {
       "name": ".300BLK",
       "station": "工作台",
-      "profit": 154757,
-      "hourly": 22108,
-      "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "7.62x54R LPS",
-      "station": "工作台",
-      "profit": 146817,
-      "hourly": 20973,
+      "profit": 152564,
+      "hourly": 21794,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -2060,8 +2085,18 @@
     {
       "name": "9x19mm PBP",
       "station": "工作台",
-      "profit": 145500,
-      "hourly": 20785,
+      "profit": 144839,
+      "hourly": 20691,
+      "hours": 7,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "7.62x54R LPS",
+      "station": "工作台",
+      "profit": 144241,
+      "hourly": 20605,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -2070,8 +2105,8 @@
     {
       "name": "6.8x51mm FMJ",
       "station": "工作台",
-      "profit": 121864,
-      "hourly": 17409,
+      "profit": 121118,
+      "hourly": 17302,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -2080,18 +2115,8 @@
     {
       "name": "4.6x30mm FMJ SX",
       "station": "工作台",
-      "profit": 113720,
-      "hourly": 16245,
-      "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "5.56x45mm M855A1",
-      "station": "工作台",
-      "profit": 102030,
-      "hourly": 14575,
+      "profit": 112630,
+      "hourly": 16090,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -2100,8 +2125,18 @@
     {
       "name": "碳纤维刺骨箭矢",
       "station": "工作台",
-      "profit": 99838,
-      "hourly": 14262,
+      "profit": 101504,
+      "hourly": 14500,
+      "hours": 7,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "5.56x45mm M855A1",
+      "station": "工作台",
+      "profit": 101247,
+      "hourly": 14463,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -2110,8 +2145,8 @@
     {
       "name": "7.62x39mm BP",
       "station": "工作台",
-      "profit": 97756,
-      "hourly": 13965,
+      "profit": 96893,
+      "hourly": 13841,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -2120,8 +2155,8 @@
     {
       "name": "7.62x54R BT",
       "station": "工作台",
-      "profit": 108433,
-      "hourly": 13554,
+      "profit": 106931,
+      "hourly": 13366,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2130,8 +2165,8 @@
     {
       "name": "45-70 Govt FMJ",
       "station": "工作台",
-      "profit": 73397,
-      "hourly": 10485,
+      "profit": 74612,
+      "hourly": 10658,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -2140,18 +2175,18 @@
     {
       "name": "7.62x51mm M80",
       "station": "工作台",
-      "profit": 57070,
-      "hourly": 8152,
+      "profit": 56036,
+      "hourly": 8005,
       "hours": 7,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
     },
     {
-      "name": "12 Gauge 箭形弹",
+      "name": "4.6x30mm Subsonic SX",
       "station": "工作台",
-      "profit": 39233,
-      "hourly": 7846,
+      "profit": 38099,
+      "hourly": 7619,
       "hours": 5,
       "level": null,
       "sourceTime": null,
@@ -2160,78 +2195,18 @@
     {
       "name": "12 Gauge独头 FTX",
       "station": "工作台",
-      "profit": 38528,
-      "hourly": 7705,
+      "profit": 37133,
+      "hourly": 7426,
       "hours": 5,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
     },
     {
-      "name": "4.6x30mm Subsonic SX",
+      "name": "12 Gauge 箭形弹",
       "station": "工作台",
-      "profit": 37003,
-      "hourly": 7400,
-      "hours": 5,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "5.7x28mm L191",
-      "station": "工作台",
-      "profit": 32737,
-      "hourly": 6547,
-      "hours": 5,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "9x39mm SP5",
-      "station": "工作台",
-      "profit": 30941,
-      "hourly": 6188,
-      "hours": 5,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "7.62x39mm PS",
-      "station": "工作台",
-      "profit": 30205,
-      "hourly": 6041,
-      "hours": 5,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "5.56x45mm M855",
-      "station": "工作台",
-      "profit": 29886,
-      "hourly": 5977,
-      "hours": 5,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "7.62x51mm BPZ",
-      "station": "工作台",
-      "profit": 29325,
-      "hourly": 5865,
-      "hours": 5,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "5.8x42mm DVP88",
-      "station": "工作台",
-      "profit": 27724,
-      "hourly": 5544,
+      "profit": 37022,
+      "hourly": 7404,
       "hours": 5,
       "level": null,
       "sourceTime": null,
@@ -2240,8 +2215,68 @@
     {
       "name": ".357 Magnum JHP",
       "station": "工作台",
-      "profit": 27557,
-      "hourly": 5511,
+      "profit": 33834,
+      "hourly": 6766,
+      "hours": 5,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "5.7x28mm L191",
+      "station": "工作台",
+      "profit": 32892,
+      "hourly": 6578,
+      "hours": 5,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "7.62x39mm PS",
+      "station": "工作台",
+      "profit": 31587,
+      "hourly": 6317,
+      "hours": 5,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "9x39mm SP5",
+      "station": "工作台",
+      "profit": 30924,
+      "hourly": 6184,
+      "hours": 5,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "5.56x45mm M855",
+      "station": "工作台",
+      "profit": 30347,
+      "hourly": 6069,
+      "hours": 5,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "7.62x51mm BPZ",
+      "station": "工作台",
+      "profit": 30073,
+      "hourly": 6014,
+      "hours": 5,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "5.8x42mm DVP88",
+      "station": "工作台",
+      "profit": 28339,
+      "hourly": 5667,
       "hours": 5,
       "level": null,
       "sourceTime": null,
@@ -2250,8 +2285,8 @@
     {
       "name": ".50 AE JHP",
       "station": "工作台",
-      "profit": 26470,
-      "hourly": 5294,
+      "profit": 27645,
+      "hourly": 5529,
       "hours": 5,
       "level": null,
       "sourceTime": null,
@@ -2260,18 +2295,8 @@
     {
       "name": "7.62x54R T46M",
       "station": "工作台",
-      "profit": 22414,
-      "hourly": 4482,
-      "hours": 5,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": ".45 ACP FMJ",
-      "station": "工作台",
-      "profit": 20180,
-      "hourly": 4036,
+      "profit": 22397,
+      "hourly": 4479,
       "hours": 5,
       "level": null,
       "sourceTime": null,
@@ -2280,18 +2305,18 @@
     {
       "name": "9x19mm RIP",
       "station": "工作台",
-      "profit": 59893,
-      "hourly": 3992,
+      "profit": 64330,
+      "hourly": 4288,
       "hours": 15,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
     },
     {
-      "name": "9x19mm AP6.3",
+      "name": ".45 ACP FMJ",
       "station": "工作台",
-      "profit": 17271,
-      "hourly": 3454,
+      "profit": 20334,
+      "hourly": 4066,
       "hours": 5,
       "level": null,
       "sourceTime": null,
@@ -2300,9 +2325,19 @@
     {
       "name": ".45 ACP RIP",
       "station": "工作台",
-      "profit": 51522,
-      "hourly": 3434,
+      "profit": 58271,
+      "hourly": 3884,
       "hours": 15,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "9x19mm AP6.3",
+      "station": "工作台",
+      "profit": 17267,
+      "hourly": 3453,
+      "hours": 5,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -2310,8 +2345,8 @@
     {
       "name": "5.7x28mm R37.F",
       "station": "工作台",
-      "profit": 44363,
-      "hourly": 2957,
+      "profit": 46190,
+      "hourly": 3079,
       "hours": 15,
       "level": null,
       "sourceTime": null,
@@ -2320,8 +2355,8 @@
     {
       "name": ".357 Magnum 9号霰射\"鼠弹\"",
       "station": "工作台",
-      "profit": 14609,
-      "hourly": 2921,
+      "profit": 15079,
+      "hourly": 3015,
       "hours": 5,
       "level": null,
       "sourceTime": null,
@@ -2330,8 +2365,8 @@
     {
       "name": "玻纤柳叶箭矢",
       "station": "工作台",
-      "profit": 14307,
-      "hourly": 2861,
+      "profit": 11479,
+      "hourly": 2295,
       "hours": 5,
       "level": null,
       "sourceTime": null,
@@ -2340,8 +2375,8 @@
     {
       "name": "12.7x55mm PS12",
       "station": "工作台",
-      "profit": 17048,
-      "hourly": 2435,
+      "profit": 14996,
+      "hourly": 2142,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -2350,7 +2385,7 @@
     {
       "name": "5.45x39mm PS",
       "station": "工作台",
-      "profit": 9394,
+      "profit": 9393,
       "hourly": 1878,
       "hours": 5,
       "level": null,
@@ -2360,25 +2395,15 @@
     {
       "name": ".300BLK",
       "station": "工作台",
-      "profit": 2000,
-      "hourly": 400,
+      "profit": 2750,
+      "hourly": 550,
       "hours": 5,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
     },
     {
-      "name": ".50 BMG M3 K-0",
-      "station": "工作台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 4,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": ".50 BMG M903 SLAP",
+      "name": "6.8x51mm AP",
       "station": "工作台",
       "profit": 0,
       "hourly": 0,
@@ -2398,17 +2423,7 @@
       "source": "准星工具站"
     },
     {
-      "name": ".338 Lap Mag AP",
-      "station": "工作台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 4,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "7.62x51mm M61",
+      "name": ".50 BMG M903 SLAP",
       "station": "工作台",
       "profit": 0,
       "hourly": 0,
@@ -2428,7 +2443,7 @@
       "source": "准星工具站"
     },
     {
-      "name": "6.8x51mm AP",
+      "name": ".338 Lap Mag AP",
       "station": "工作台",
       "profit": 0,
       "hourly": 0,
@@ -2438,11 +2453,21 @@
       "source": "准星工具站"
     },
     {
-      "name": "12 Gauge独头 AP-20",
+      "name": ".50 BMG M3 K-0",
       "station": "工作台",
-      "profit": -7028,
-      "hourly": -1004,
-      "hours": 7,
+      "profit": 0,
+      "hourly": 0,
+      "hours": 4,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "7.62x51mm M61",
+      "station": "工作台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 4,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -2450,9 +2475,19 @@
     {
       "name": "12.7x55mm PS12A",
       "station": "工作台",
-      "profit": -8272,
-      "hourly": -1654,
+      "profit": -7876,
+      "hourly": -1575,
       "hours": 5,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "12 Gauge独头 AP-20",
+      "station": "工作台",
+      "profit": -12134,
+      "hourly": -1733,
+      "hours": 7,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -2460,18 +2495,8 @@
     {
       "name": ".50 AE FMJ",
       "station": "工作台",
-      "profit": -14518,
-      "hourly": -2074,
-      "hours": 7,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": ".357 Magnum FMJ",
-      "station": "工作台",
-      "profit": -18744,
-      "hourly": -2677,
+      "profit": -15226,
+      "hourly": -2175,
       "hours": 7,
       "level": null,
       "sourceTime": null,
@@ -2480,9 +2505,19 @@
     {
       "name": "45-70 Govt RN",
       "station": "工作台",
-      "profit": -14183,
-      "hourly": -2836,
+      "profit": -12201,
+      "hourly": -2440,
       "hours": 5,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": ".357 Magnum FMJ",
+      "station": "工作台",
+      "profit": -18348,
+      "hourly": -2621,
+      "hours": 7,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -2490,8 +2525,8 @@
     {
       "name": "45-70 Govt FTX",
       "station": "工作台",
-      "profit": -38921,
-      "hourly": -4865,
+      "profit": -43793,
+      "hourly": -5474,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2500,8 +2535,8 @@
     {
       "name": "12.7x55mm PS12B",
       "station": "工作台",
-      "profit": -119085,
-      "hourly": -14885,
+      "profit": -119052,
+      "hourly": -14881,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2510,38 +2545,8 @@
     {
       "name": "9x19mm 7N30",
       "station": "工作台",
-      "profit": -486083,
-      "hourly": -60760,
-      "hours": 8,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "精密护甲维修包",
-      "station": "制药台",
-      "profit": 45542,
-      "hourly": 5692,
-      "hours": 8,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "高级护甲维修组合",
-      "station": "制药台",
-      "profit": 40243,
-      "hourly": 5030,
-      "hours": 8,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "精密头盔维修包",
-      "station": "制药台",
-      "profit": 39308,
-      "hourly": 4913,
+      "profit": -491484,
+      "hourly": -61435,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2550,8 +2555,28 @@
     {
       "name": "战地医疗箱",
       "station": "制药台",
-      "profit": 37845,
-      "hourly": 4730,
+      "profit": 45243,
+      "hourly": 5655,
+      "hours": 8,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "精密护甲维修包",
+      "station": "制药台",
+      "profit": 44012,
+      "hourly": 5501,
+      "hours": 8,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "精密头盔维修包",
+      "station": "制药台",
+      "profit": 40850,
+      "hourly": 5106,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2560,8 +2585,18 @@
     {
       "name": "体能强化剂",
       "station": "制药台",
-      "profit": 35153,
-      "hourly": 4394,
+      "profit": 38118,
+      "hourly": 4764,
+      "hours": 8,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "高级护甲维修组合",
+      "station": "制药台",
+      "profit": 36265,
+      "hourly": 4533,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2570,8 +2605,8 @@
     {
       "name": "感知强化剂",
       "station": "制药台",
-      "profit": 30226,
-      "hourly": 3778,
+      "profit": 31850,
+      "hourly": 3981,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2580,8 +2615,8 @@
     {
       "name": "M2肌肉注射剂",
       "station": "制药台",
-      "profit": 25592,
-      "hourly": 3199,
+      "profit": 28824,
+      "hourly": 3603,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2590,8 +2625,8 @@
     {
       "name": "高级头盔维修组合",
       "station": "制药台",
-      "profit": 22185,
-      "hourly": 2773,
+      "profit": 18326,
+      "hourly": 2290,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2600,8 +2635,8 @@
     {
       "name": "OE2战斗兴奋剂",
       "station": "制药台",
-      "profit": 13627,
-      "hourly": 1135,
+      "profit": 15115,
+      "hourly": 1259,
       "hours": 12,
       "level": null,
       "sourceTime": null,
@@ -2610,8 +2645,8 @@
     {
       "name": "体能激活针",
       "station": "制药台",
-      "profit": 10888,
-      "hourly": 907,
+      "profit": 11300,
+      "hourly": 941,
       "hours": 12,
       "level": null,
       "sourceTime": null,
@@ -2620,8 +2655,8 @@
     {
       "name": "感知激活针",
       "station": "制药台",
-      "profit": 8748,
-      "hourly": 729,
+      "profit": 8988,
+      "hourly": 749,
       "hours": 12,
       "level": null,
       "sourceTime": null,
@@ -2630,8 +2665,8 @@
     {
       "name": "M1肌肉强化针",
       "station": "制药台",
-      "profit": 6991,
-      "hourly": 582,
+      "profit": 7205,
+      "hourly": 600,
       "hours": 12,
       "level": null,
       "sourceTime": null,
@@ -2640,8 +2675,8 @@
     {
       "name": "去甲肾上腺素",
       "station": "制药台",
-      "profit": 5357,
-      "hourly": 446,
+      "profit": 5501,
+      "hourly": 458,
       "hours": 12,
       "level": null,
       "sourceTime": null,
@@ -2660,8 +2695,8 @@
     {
       "name": "重型突击背心",
       "station": "防具台",
-      "profit": 209521,
-      "hourly": 26190,
+      "profit": 207525,
+      "hourly": 25940,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2670,8 +2705,8 @@
     {
       "name": "H09 防暴头盔",
       "station": "防具台",
-      "profit": 188142,
-      "hourly": 23517,
+      "profit": 187683,
+      "hourly": 23460,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2680,8 +2715,8 @@
     {
       "name": "FS复合防弹衣",
       "station": "防具台",
-      "profit": 172760,
-      "hourly": 21595,
+      "profit": 170153,
+      "hourly": 21269,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2690,8 +2725,8 @@
     {
       "name": "Hvk-2防弹衣",
       "station": "防具台",
-      "profit": 167663,
-      "hourly": 20957,
+      "profit": 165380,
+      "hourly": 20672,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2700,8 +2735,8 @@
     {
       "name": "DICH-1战术头盔",
       "station": "防具台",
-      "profit": 135275,
-      "hourly": 16909,
+      "profit": 132868,
+      "hourly": 16608,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2710,8 +2745,8 @@
     {
       "name": "GT5野战背包",
       "station": "防具台",
-      "profit": 98705,
-      "hourly": 12338,
+      "profit": 102670,
+      "hourly": 12833,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2720,8 +2755,8 @@
     {
       "name": "GN 重型头盔",
       "station": "防具台",
-      "profit": 87284,
-      "hourly": 10910,
+      "profit": 85640,
+      "hourly": 10705,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2730,18 +2765,8 @@
     {
       "name": "GIR野战胸挂",
       "station": "防具台",
-      "profit": 67954,
+      "profit": 67957,
       "hourly": 8494,
-      "hours": 8,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "D3战术登山包",
-      "station": "防具台",
-      "profit": 56632,
-      "hourly": 7079,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2750,9 +2775,19 @@
     {
       "name": "GN 久战重型夜视头盔",
       "station": "防具台",
-      "profit": 96862,
-      "hourly": 6918,
+      "profit": 105469,
+      "hourly": 7533,
       "hours": 14,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "D3战术登山包",
+      "station": "防具台",
+      "profit": 55896,
+      "hourly": 6987,
+      "hours": 8,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -2760,8 +2795,8 @@
     {
       "name": "DRC先进侦察胸挂",
       "station": "防具台",
-      "profit": 48153,
-      "hourly": 6019,
+      "profit": 49178,
+      "hourly": 6147,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2770,8 +2805,8 @@
     {
       "name": "MK-2战术背心",
       "station": "防具台",
-      "profit": 88506,
-      "hourly": 5531,
+      "profit": 88519,
+      "hourly": 5532,
       "hours": 16,
       "level": null,
       "sourceTime": null,
@@ -2780,8 +2815,8 @@
     {
       "name": "HLS-2重型背包",
       "station": "防具台",
-      "profit": 44187,
-      "hourly": 5523,
+      "profit": 43970,
+      "hourly": 5496,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2790,8 +2825,8 @@
     {
       "name": "DT-AVS防弹衣",
       "station": "防具台",
-      "profit": 73270,
-      "hourly": 4579,
+      "profit": 73590,
+      "hourly": 4599,
       "hours": 16,
       "level": null,
       "sourceTime": null,
@@ -2800,8 +2835,8 @@
     {
       "name": "DICH 训练头盔",
       "station": "防具台",
-      "profit": 62785,
-      "hourly": 4484,
+      "profit": 63208,
+      "hourly": 4514,
       "hours": 14,
       "level": null,
       "sourceTime": null,
@@ -2810,8 +2845,8 @@
     {
       "name": "Mask-1铁壁头盔",
       "station": "防具台",
-      "profit": 33884,
-      "hourly": 4235,
+      "profit": 34729,
+      "hourly": 4341,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2820,8 +2855,8 @@
     {
       "name": "突击手防弹背心",
       "station": "防具台",
-      "profit": 66717,
-      "hourly": 4169,
+      "profit": 66877,
+      "hourly": 4179,
       "hours": 16,
       "level": null,
       "sourceTime": null,
@@ -2830,8 +2865,8 @@
     {
       "name": "GT1 战术头盔",
       "station": "防具台",
-      "profit": 57264,
-      "hourly": 4090,
+      "profit": 57446,
+      "hourly": 4103,
       "hours": 14,
       "level": null,
       "sourceTime": null,
@@ -2840,8 +2875,8 @@
     {
       "name": "ALS背负系统",
       "station": "防具台",
-      "profit": 30153,
-      "hourly": 3769,
+      "profit": 30669,
+      "hourly": 3833,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2850,8 +2885,8 @@
     {
       "name": "突击者战术背心",
       "station": "防具台",
-      "profit": 27170,
-      "hourly": 3396,
+      "profit": 27163,
+      "hourly": 3395,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2860,8 +2895,8 @@
     {
       "name": "HMP特勤防弹衣",
       "station": "防具台",
-      "profit": 48735,
-      "hourly": 3045,
+      "profit": 49368,
+      "hourly": 3085,
       "hours": 16,
       "level": null,
       "sourceTime": null,
@@ -2870,8 +2905,8 @@
     {
       "name": "MHS 战术头盔",
       "station": "防具台",
-      "profit": 38890,
-      "hourly": 2777,
+      "profit": 39116,
+      "hourly": 2794,
       "hours": 14,
       "level": null,
       "sourceTime": null,
@@ -2880,8 +2915,8 @@
     {
       "name": "GT1户外登山包",
       "station": "防具台",
-      "profit": 29549,
-      "hourly": 2462,
+      "profit": 29536,
+      "hourly": 2461,
       "hours": 12,
       "level": null,
       "sourceTime": null,
@@ -2890,8 +2925,8 @@
     {
       "name": "D2战术登山包",
       "station": "防具台",
-      "profit": 25741,
-      "hourly": 2145,
+      "profit": 26351,
+      "hourly": 2195,
       "hours": 12,
       "level": null,
       "sourceTime": null,
@@ -2900,8 +2935,8 @@
     {
       "name": "穿山甲通用战术包",
       "station": "防具台",
-      "profit": 20998,
-      "hourly": 1749,
+      "profit": 22333,
+      "hourly": 1861,
       "hours": 12,
       "level": null,
       "sourceTime": null,
@@ -2910,8 +2945,8 @@
     {
       "name": "MAP侦察背包",
       "station": "防具台",
-      "profit": 10541,
-      "hourly": 878,
+      "profit": 11348,
+      "hourly": 945,
       "hours": 12,
       "level": null,
       "sourceTime": null,
@@ -2920,8 +2955,8 @@
     {
       "name": "野战徒步背包",
       "station": "防具台",
-      "profit": 8817,
-      "hourly": 734,
+      "profit": 9747,
+      "hourly": 812,
       "hours": 12,
       "level": null,
       "sourceTime": null,
@@ -2930,8 +2965,8 @@
     {
       "name": "强袭战术背心",
       "station": "防具台",
-      "profit": 1881,
-      "hourly": 235,
+      "profit": 2300,
+      "hourly": 287,
       "hours": 8,
       "level": null,
       "sourceTime": null,
@@ -2940,55 +2975,15 @@
     {
       "name": "D6 战术头盔",
       "station": "防具台",
-      "profit": 508,
-      "hourly": 36,
+      "profit": 554,
+      "hourly": 39,
       "hours": 14,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
     },
     {
-      "name": "DICH-9重型头盔",
-      "station": "防具台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 12,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "金刚防弹衣",
-      "station": "防具台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 12,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "泰坦防弹装甲",
-      "station": "防具台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 12,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "GT5 指挥官头盔",
-      "station": "防具台",
-      "profit": 0,
-      "hourly": 0,
-      "hours": 12,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "H70 夜视精英头盔",
+      "name": "特里克MAS2.0装甲",
       "station": "防具台",
       "profit": 0,
       "hourly": 0,
@@ -3018,7 +3013,47 @@
       "source": "准星工具站"
     },
     {
-      "name": "特里克MAS2.0装甲",
+      "name": "H70 夜视精英头盔",
+      "station": "防具台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 12,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "DICH-9重型头盔",
+      "station": "防具台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 12,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "GT5 指挥官头盔",
+      "station": "防具台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 12,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "泰坦防弹装甲",
+      "station": "防具台",
+      "profit": 0,
+      "hourly": 0,
+      "hours": 12,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "金刚防弹衣",
       "station": "防具台",
       "profit": 0,
       "hourly": 0,
@@ -3030,18 +3065,8 @@
     {
       "name": "飓风战术胸挂",
       "station": "防具台",
-      "profit": -33134,
-      "hourly": -2761,
-      "hours": 12,
-      "level": null,
-      "sourceTime": null,
-      "source": "准星工具站"
-    },
-    {
-      "name": "黑鹰野战胸挂",
-      "station": "防具台",
-      "profit": -45378,
-      "hourly": -3781,
+      "profit": -34622,
+      "hourly": -2885,
       "hours": 12,
       "level": null,
       "sourceTime": null,
@@ -3050,9 +3075,19 @@
     {
       "name": "GN 重型夜视头盔",
       "station": "防具台",
-      "profit": -36967,
-      "hourly": -4620,
+      "profit": -24817,
+      "hourly": -3102,
       "hours": 8,
+      "level": null,
+      "sourceTime": null,
+      "source": "准星工具站"
+    },
+    {
+      "name": "黑鹰野战胸挂",
+      "station": "防具台",
+      "profit": -46866,
+      "hourly": -3905,
+      "hours": 12,
       "level": null,
       "sourceTime": null,
       "source": "准星工具站"
@@ -3060,8 +3095,8 @@
     {
       "name": "DAR突击手胸挂",
       "station": "防具台",
-      "profit": -70182,
-      "hourly": -5848,
+      "profit": -72439,
+      "hourly": -6036,
       "hours": 12,
       "level": null,
       "sourceTime": null,
